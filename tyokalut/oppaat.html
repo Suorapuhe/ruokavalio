@@ -1,0 +1,687 @@
+<!-- Oppaiden lähdeteksti. tyokalut/rakenna.mjs tekee näistä alasivut (liikunta.html, ravitsemuksen-laatu.html,
+     mihin-tama-perustuu.html, juomat.html, e-koodit.html ja E-koodisivujen maininnat). Sovellus (index.html) ei näytä näitä. -->
+<section id="v-liikunta" class="info">
+  <h2>Liikunta ja pitkäikäisyys</h2>
+  <p class="oma-sivu noprint"><a href="liikunta.html">Avaa omana sivuna →</a></p>
+  <div class="rel noprint"><a href="#perhe" data-go="perhe">Perhe</a><a href="#lista" data-go="lista">Ruokalista</a></div>
+  <div id="moveOut"></div>
+  <div class="card">
+    <h3>Mikä liikunta pidentää ikää – tutkimusnäyttö</h3>
+    <p>Liikunnan ja kuolleisuuden yhteyttä on tutkittu suurissa seurantatutkimuksissa eli kohorteissa, joissa ihmisten liikkumista mitataan ja heitä seurataan vuosia. Tällaiset tutkimukset eivät yksin todista syy-yhteyttä, mutta kun sama tulos toistuu kymmenissä aineistoissa ja annos–vastesuhde on selvä (enemmän liikuntaa, pienempi riski tiettyyn rajaan asti), näyttöä pidetään vahvana.</p>
+<p>Alla on kolme liikunnan muotoa, joista näyttö on selkein, ja niiden perusteella generaattorin liikuntalistaan on otettu sekä arkiliikunta, voimaharjoittelu että raskas kestävyysliikunta.</p>
+    <p><b>Askeleet.</b> 15 kohortin meta-analyysissä eli tutkimusten yhdistelmäanalyysissä kuolleisuus pieneni askelmäärän kasvaessa, kunnes hyöty tasaantui. Yli 60-vuotiailla tasanne saavutettiin noin 6 000–8 000 ja nuoremmilla noin 8 000–10 000 askeleen kohdalla päivässä.</p>
+<p>Käytännössä suurin hyöty tulee vähän liikkuvan ihmisen ensimmäisistä lisätuhansista: siirtyminen 3 000 askeleesta 7 000 askeleeseen merkitsee enemmän kuin siirtyminen 10 000 askeleesta 14 000 askeleeseen. <span class="muted"><a href="https://pubmed.ncbi.nlm.nih.gov/35247352/" target="_blank" rel="noopener">Paluch ym., Lancet Public Health 2022</a></span></p>
+    <p><b>Voimaharjoittelu.</b> Lihaksia vahvistava liikunta 30–60 minuuttia viikossa oli yhteydessä 10–20 % pienempään kokonaiskuolleisuuteen sekä sydän- ja syöpäkuolleisuuteen. Yli tunnin viikkomäärästä ei ollut lisähyötyä, mutta voima- ja kestävyysliikunnan yhdistelmä oli yhteydessä pienimpään riskiin.</p>
+<p>Tämä tarkoittaa, että kaksi lyhyttä kuntosali- tai kehonpainotreeniä viikossa riittää kattamaan voimaharjoittelun hyödyt, kun rinnalla on kestävyysliikuntaa. <span class="muted"><a href="https://pubmed.ncbi.nlm.nih.gov/35228201/" target="_blank" rel="noopener">Momma ym., Br J Sports Med 2022</a></span></p>
+    <p><b>Kestävyyskunto.</b> Aineistossa, jossa 122 007 ihmistä oli käynyt juoksumattorasituskokeessa, parempi kestävyyskunto oli yhteydessä pienempään kuolleisuuteen ilman ylärajaa: parhaimmassa kuntoluokassa riski oli pienin. Heikko kunto oli riskitekijänä yhtä vahva kuin tupakointi tai diabetes.</p>
+<p>Kestävyyskunto nousee tehokkaimmin, kun osa liikunnasta on niin raskasta, että hengitys kiihtyy selvästi. Tämän vuoksi listalla on myös raskas kestävyysliikunta, kuten juoksu, intervallit ja pallopelit. <span class="muted"><a href="https://pubmed.ncbi.nlm.nih.gov/30646252/" target="_blank" rel="noopener">Mandsager ym., JAMA Netw Open 2018</a></span></p>
+    <p><b>Proteiini.</b> Lihasmassa ja lihasvoima suojaavat vanhetessa kaatumisilta ja toimintakyvyn heikkenemiseltä, ja lihaksen ylläpito vaatii sekä harjoittelua että riittävästi proteiinia. Siksi generaattori nostaa proteiinitavoitetta harjoittelun mukaan: voimaharjoittelijoilla tavoite on 1,6 g painokiloa kohden, laihduttaessa ja lihasta kasvattaessa 1,8 g/kg ja kehonkoostumusta muuttaessa 2,0 g/kg.</p>
+<p>Yli 65-vuotiaille tavoite on vähintään 1,2 g/kg, koska ikääntyvä lihas tarvitsee saman vasteen saamiseksi enemmän proteiinia kuin nuori.</p>
+  </div>
+  <div class="card">
+    <h3>Mitä perusaineenvaihdunta tarkoittaa</h3>
+    <p>Perusaineenvaihdunta (englanniksi basal metabolic rate, BMR) on energiamäärä, jonka elimistö kuluttaa täydessä levossa pelkkään elossa pysymiseen: sydämen ja hengityksen työhön, aivojen toimintaan, maksan ja munuaisten aineenvaihduntaan, ruumiinlämmön ylläpitoon ja solujen jatkuvaan uusiutumiseen. Se mitataan aamulla heti heräämisen jälkeen, makuuasennossa, yön paaston jälkeen ja huoneenlämmössä.</p>
+<p>Lähes samaa asiaa tarkoittaa lepoaineenvaihdunta (resting energy expenditure, REE, tai resting metabolic rate, RMR), joka mitataan levossa mutta väljemmin ehdoin. Tällä sivulla molemmista käytetään nimeä lepokulutus.</p>
+    <p>Lepokulutus on useimmilla ihmisillä suurin yksittäinen osa vuorokauden energiankulutusta, tyypillisesti yli puolet. Siksi koko laskelma rakennetaan sen varaan: ensin arvioidaan lepokulutus, ja sitten se kerrotaan aktiivisuutta kuvaavalla kertoimella. Lepokulutus riippuu ennen kaikkea rasvattoman kudoksen eli lihasten, luiden ja sisäelinten määrästä.</p>
+<p>Siksi isokokoinen ja lihaksikas ihminen kuluttaa levossakin enemmän kuin pienikokoinen, ja miehet kuluttavat keskimäärin enemmän kuin samanpainoiset naiset. Iän myötä lepokulutus pienenee, osin lihasmassan vähenemisen vuoksi.</p>
+    <p>Lepokulutuksen voi mitata epäsuoralla kalorimetrialla, jossa laite mittaa hengitysilmasta hapenkulutuksen ja hiilidioksidin tuoton ja laskee niistä energiankulutuksen. Mittaus vaatii laitteiston ja tarkat olosuhteet, joten arjessa lepokulutus arvioidaan ennustekaavalla.</p>
+<p>Kaavat on johdettu aineistoista, joissa lepokulutus on mitattu sadoilta tai tuhansilta ihmisiltä ja sen riippuvuus painosta, pituudesta, iästä ja sukupuolesta on mallinnettu tilastollisesti.</p>
+  </div>
+  <div class="card">
+    <h3>Mifflin–St Jeor -kaava aikuisille</h3>
+    <p>Aikuisten lepokulutus lasketaan Mifflin–St Jeor -kaavalla, joka on nimetty tutkimuksen kahden ensimmäisen kirjoittajan mukaan. Kaava julkaistiin vuonna 1990. Se johdettiin 498 terveen 19–78-vuotiaan aikuisen aineistosta (247 naista ja 251 miestä), joista 264 oli normaalipainoisia ja 234 lihavia.</p>
+<p>Jokaisen lepokulutus mitattiin epäsuoralla kalorimetrialla, ja paino, pituus, ikä ja sukupuoli selittivät yhdessä noin 71 % mitattujen arvojen vaihtelusta. Samassa tutkimuksessa todettiin, että vuonna 1919 julkaistu ja pitkään käytetty Harris–Benedict-kaava yliarvioi mitatun lepokulutuksen keskimäärin 5 %. <span class="muted"><a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" target="_blank" rel="noopener">Mifflin ym., Am J Clin Nutr 1990</a></span></p>
+    <p>Kaava on yksinkertainen, ja sen voi laskea itse. Paino syötetään kilogrammoina, pituus senttimetreinä ja ikä vuosina, ja tulos on kilokaloreina vuorokaudessa:</p>
+    <ul>
+      <li><b>Miehet:</b> 10 × paino + 6,25 × pituus − 5 × ikä + 5</li>
+      <li><b>Naiset:</b> 10 × paino + 6,25 × pituus − 5 × ikä − 161</li>
+    </ul>
+    <p>Esimerkiksi 35-vuotiaan, 168 cm pitkän ja 65 kg painavan naisen lepokulutus on 650 + 1 050 − 175 − 161 = noin 1 360 kcal vuorokaudessa. 40-vuotiaan, 180 cm pitkän ja 80 kg painavan miehen lepokulutus on 800 + 1 125 − 200 + 5 = noin 1 730 kcal. Kaavasta näkee suoraan, että jokainen lisäkilo nostaa lepokulutusta noin 10 kcal ja jokainen ikävuosi laskee sitä 5 kcal.</p>
+    <p>Yhdysvaltain ravitsemusasiantuntijoiden järjestön järjestelmällisessä katsauksessa verrattiin neljää yleisintä kaavaa (Harris–Benedict, Mifflin–St Jeor, Owen ja FAO/WHO/UNU). Mifflin–St Jeor osui mitatun lepokulutuksen 10 %:n sisään useammin kuin muut kaavat sekä normaalipainoisilla että lihavilla, ja sen virhehaarukka oli kapein.</p>
+<p>Katsaus muistuttaa kuitenkin, että yksittäisen ihmisen kohdalla virhe voi olla huomattava ja että ikääntyneet ja etniset vähemmistöt olivat aineistoissa aliedustettuina. Kaava ei tunne kehonkoostumusta, joten hyvin lihaksikkaan tai paljon rasvakudosta kantavan kohdalla virhe voi olla tavallista suurempi. <span class="muted"><a href="https://pubmed.ncbi.nlm.nih.gov/15883556/" target="_blank" rel="noopener">Frankenfield ym., J Am Diet Assoc 2005</a></span></p>
+  </div>
+  <div class="card">
+    <h3>Schofieldin kaavat lapsille ja nuorille</h3>
+    <p>Mifflin–St Jeor on johdettu aikuisista, eikä sitä ole tarkoitettu lapsille. Kasvavan lapsen lepokulutus painokiloa kohden on selvästi suurempi kuin aikuisen, ja suhde muuttuu nopeasti iän myötä. Siksi alle 18-vuotiaiden lepokulutus lasketaan Schofieldin kaavoilla.</p>
+<p>Tilastotieteilijä W. N. Schofield kokosi vuonna 1985 noin 50 vuoden ajalta julkaistut perusaineenvaihdunnan mittaukset, seuloi ne tilastollisesti ja laski niistä erilliset kaavat miehille ja naisille kuudessa ikäryhmässä vauvaiästä yli 60-vuotiaisiin.</p>
+<p>Hän totesi myös, että monimutkaisemmat kaavat eivät juuri parantaneet tarkkuutta ja että yksittäisen ihmisen ennustevirhe on väistämättä melko suuri. <span class="muted"><a href="https://pubmed.ncbi.nlm.nih.gov/4044297/" target="_blank" rel="noopener">Schofield, Hum Nutr Clin Nutr 1985</a></span></p>
+    <p>YK:n elintarvike- ja maatalousjärjestö FAO, Maailman terveysjärjestö WHO ja YK:n yliopisto UNU käyttävät Schofieldin kaavoja energiantarpeen arvioinnissa. Vuoden 2001 asiantuntijaraportissa ne päätettiin säilyttää, koska uudempia kaavoja ei pidetty riittävän luotettavina niiden korvaajiksi.</p>
+<p>Raportin versiossa lepokulutus lasketaan pelkästä painosta ikäryhmän ja sukupuolen mukaan, ja samaa versiota käyttää generaattori. Painoon perustuva kaava on käytännöllinen, koska lapsen paino tiedetään yleensä tarkasti ja kasvukäyrät seuraavat sitä. <span class="muted"><a href="https://www.fao.org/4/y5686e/y5686e07.htm" target="_blank" rel="noopener">FAO/WHO/UNU 2001: Human energy requirements</a></span></p>
+    <p>Generaattorin ikärajan (alin ikä 3 vuotta) vuoksi käytössä ovat ikäryhmien 3–10 ja 10–18 vuotta kaavat. Ne antavat lepokulutuksen kilokaloreina vuorokaudessa, kun paino syötetään kilogrammoina:</p>
+    <ul>
+      <li><b>Pojat 3–10 v:</b> 22,706 × paino + 504,3</li>
+      <li><b>Tytöt 3–10 v:</b> 20,315 × paino + 485,9</li>
+      <li><b>Pojat 10–18 v:</b> 17,686 × paino + 658,2</li>
+      <li><b>Tytöt 10–18 v:</b> 13,384 × paino + 692,6</li>
+    </ul>
+    <p>Esimerkiksi 8-vuotiaan, 26 kg painavan pojan lepokulutus on 22,706 × 26 + 504,3 = noin 1 095 kcal vuorokaudessa. FAO:n taulukon mukaan kaavojen keskivirhe on 3–10-vuotiailla noin 70 kcal ja 10–18-vuotiailla noin 105–111 kcal vuorokaudessa. Murrosiässä kasvupyrähdyksen ajoitus vaihtelee paljon, joten nuoren todellinen tarve voi poiketa arviosta enemmän kuin pienen lapsen.</p>
+  </div>
+  <div class="card">
+    <h3>PAL eli liikuntakerroin</h3>
+    <p>PAL (physical activity level) on luku, joka kertoo, montako kertaa lepokulutuksen verran ihminen kuluttaa energiaa koko vuorokaudessa. Se lasketaan jakamalla vuorokauden kokonaiskulutus lepokulutuksella. Kun lepokulutus kerrotaan PAL-arvolla, saadaan vuorokauden energiantarve. Esimerkin 65-kiloisen naisen lepokulutus 1 360 kcal kerrottuna PAL-arvolla 1,6 tarkoittaa noin 2 180 kcal vuorokaudessa.</p>
+    <p>FAO/WHO/UNU:n raportti jakaa aikuisten pitkäaikaiset PAL-arvot kolmeen elämäntapaluokkaan. Istuva tai kevyesti aktiivinen elämä (PAL 1,40–1,69) kuvaa esimerkiksi toimistotyöntekijää, joka kulkee autolla eikä juuri liiku vapaa-ajallaan.</p>
+<p>Aktiivinen tai kohtalaisen aktiivinen elämä (1,70–1,99) syntyy joko kohtalaisen raskaasta työstä tai siitä, että istumatyötä tekevä liikkuu säännöllisesti, esimerkiksi hölkkää tai pyöräilee noin tunnin päivässä.</p>
+<p>Raskaasti aktiivinen elämä (2,00–2,40) tarkoittaa raskasta ruumiillista työtä tai hyvin runsasta liikuntaa. Raportin mukaan yli 2,40:n arvoja on vaikea ylläpitää pitkään. <span class="muted"><a href="https://www.fao.org/4/y5686e/y5686e07.htm" target="_blank" rel="noopener">FAO/WHO/UNU 2001: Human energy requirements</a></span></p>
+    <p>Valmiissa ruokavaliolaskureissa PAL valitaan yleensä yhdestä luokasta arvioimalla. Generaattori laskee sen sen sijaan osista: työstä, arjen askelista ja jokaisesta liikuntalajista erikseen. Tulos on henkilön oma PAL, joka näkyy liikuntakortissa ja jolla kaikki annokset skaalataan.</p>
+  </div>
+  <div class="card">
+    <h3>MET ja vuoden 2024 Compendium</h3>
+    <p>MET (metabolinen ekvivalentti) kertoo, montako kertaa enemmän energiaa toiminta kuluttaa kuin rauhallinen istuminen levossa. Yksi MET on lepokulutus, kolme MET:iä tarkoittaa kolminkertaista kulutusta ja kymmenen MET:iä kymmenkertaista. Rauhallinen kävely on noin 3 MET:iä, juoksu 10 km/h:n vauhdilla noin 9 MET:iä.</p>
+<p>Sopimuksen mukaan yksi MET vastaa hapenkulutusta 3,5 ml painokiloa kohden minuutissa, mikä on noin 1 kcal painokiloa kohden tunnissa.</p>
+    <p>Lajien MET-arvot on koottu Compendium of Physical Activities -luetteloon, joka julkaistiin ensimmäisen kerran vuonna 1993 ja jota on päivitetty vuosina 2000, 2011 ja 2024. Vuoden 2024 aikuisten versiota varten tutkijat kävivät läpi yli 32 000 tutkimuksen tiivistelmää ja poimivat 701 julkaisusta 2 356 mitattua kulutusarvoa. Luetteloon lisättiin 303 uutta toimintaa, ja 176 aiempaa arvoa korjattiin.</p>
+<p>Mukana on 1 114 toimintaa, joista 912:lla on mitattu ja 202:lla arvioitu MET-arvo. Versio on rajattu 19–59-vuotiaisiin poistamalla yli 60-vuotiaiden mittaukset. <span class="muted"><a href="https://pubmed.ncbi.nlm.nih.gov/38242596/" target="_blank" rel="noopener">Herrmann ym., J Sport Health Sci 2024</a></span></p>
+    <p>Generaattorissa jokaisella lajilla ja teholla on oma MET-arvonsa tästä luettelosta. Esimerkiksi perinteinen kuntosaliharjoittelu on 3,5, raskaat perusliikkeet 5,0, kehonpainotreeni kuntopiirinä 6,0, jalkapalloharjoitus 7,0, jalkapallo-ottelu 9,5 ja juoksu 10 km/h:n vauhdilla 9,3 MET:iä. Kuntosaliharjoittelun arvo on yllättävän pieni, koska tunnin treenistä suuri osa on sarjojen välisiä palautuksia.</p>
+  </div>
+  <div class="card">
+    <h3>Korjattu MET: miksi käytämme omaa lepokulutusta</h3>
+    <p>MET:n vakio, 3,5 ml happea painokiloa kohden minuutissa, on peräisin yhden 70-kiloisen 40-vuotiaan miehen mittauksesta. Tutkimuksessa, jossa lepokulutus mitattiin 769 aikuiselta (642 naista ja 127 miestä, 18–74-vuotiaita, painoltaan 35–186 kg), keskimääräinen lepokulutus oli 0,84 kcal painokiloa kohden tunnissa. Vakio 1 kcal/kg/h yliarvioi siis lepokulutuksen keskimäärin 20 %.</p>
+<p>Ero johtui pääosin kehonkoostumuksesta: rasvakudos kuluttaa levossa vähemmän energiaa kuin lihas, joten paljon rasvakudosta kantavan lepokulutus painokiloa kohden on pienempi. Tutkijat suosittelivat korjaamaan MET-laskelmat mitatulla tai kaavalla arvioidulla lepokulutuksella. <span class="muted"><a href="https://pubmed.ncbi.nlm.nih.gov/15831804/" target="_blank" rel="noopener">Byrne ym., J Appl Physiol 2005</a></span></p>
+    <p>Generaattori tekee juuri tämän korjauksen. Harjoituksen kulutus lasketaan kaavalla (MET − 1) × oma lepokulutus tunnissa × kesto tunteina. Oma lepokulutus tunnissa saadaan jakamalla Mifflin–St Jeor- tai Schofield-kaavan tulos 24:llä. Yksi MET vähennetään, koska lepokulutus sisältyy jo vuorokauden perustasoon; ilman vähennystä harjoituksen ajan lepokulutus laskettaisiin kahteen kertaan.</p>
+    <p>Ero näkyy esimerkissä. Edellä mainitun 65-kiloisen naisen lepokulutus on noin 57 kcal tunnissa eli noin 0,87 kcal/kg/h. Tunnin juoksu (9,3 MET) kuluttaa hänellä lepokulutuksen lisäksi (9,3 − 1) × 57 = noin 470 kcal. Taulukkovakiolla laskettuna tulos olisi (9,3 − 1) × 65 = noin 540 kcal, eli noin 70 kcal enemmän. Ero on suurin naisilla, ikääntyneillä ja paljon rasvakudosta kantavilla.</p>
+<p>Lapsilla lepokulutus painokiloa kohden on suurempi kuin aikuisella, joten oma lepokulutus korjaa arviota myös heidän kohdallaan, vaikka Compendiumin aikuisarvoja ei ole mitattu lapsilta.</p>
+  </div>
+  <div class="card">
+    <h3>Miten generaattori laskee työn ja arjen liikunnan</h3>
+    <p>Työn raskaus valitaan viidestä tasosta. Kullakin tasolla on 8 tunnin työpäivän PAL-kerroin, joka on johdettu FAO/WHO/UNU:n elämäntapaluokista. Kerroin painotetaan työpäivien määrällä ja vuoron pituudella: 12 tunnin vuoro nostaa työn osuutta ja 4 tunnin vuoro pienentää sitä. Vapaapäivät lasketaan kevyenä arkena kertoimella 1,4. Työpäivän kertoimet 8 tunnin vuorolle ovat:</p>
+    <ul>
+      <li><b>Ei työssä:</b> 1,4</li>
+      <li><b>Tosi kevyt</b> (istumatyö, lähes ei liikettä): 1,4</li>
+      <li><b>Kevyt</b> (istumatyö, jonkin verran kävelyä tai seisomista): 1,6</li>
+      <li><b>Raskas</b> (seisova ja liikkuva työ, nostelua, esim. hoitotyö, kauppa, varasto): 1,85</li>
+      <li><b>Tosi raskas</b> (jatkuva raskas ruumiillinen työ, esim. rakennus, metsä, maatalous, raudoitus): 2,2</li>
+    </ul>
+    <p>Esimerkiksi tosi raskas työ 5 × 8 tuntia viikossa nostaa viikon keskiarvon noin 1,97:ään ennen vapaa-ajan liikuntaa, kun toimistotyössä se on 1,4. Ero vastaa 80-kiloisella miehellä yli 900 kcal:a vuorokaudessa, joten työn raskaus on usein suurempi tekijä kuin vapaa-ajan liikunta. Kaikki tasot sisältävät noin 5 000 askelta päivässä. <span class="muted"><a href="https://www.fao.org/4/y5686e/y5686e07.htm" target="_blank" rel="noopener">FAO/WHO/UNU 2001: Human energy requirements</a></span></p>
+    <p>Alle 18-vuotiailla ei ole työtasoa. Koulupäivän välitunnit ja koulumatkat nostavat heidän perustasonsa 1,5:een, ja harrastukset lisätään lajeina samalla tavalla kuin aikuisilla.</p>
+    <p>Perustason 5 000 askeleen yli menevät askeleet lisätään erikseen: noin 0,38 kcal painokiloa kohden tuhatta askelta kohden. 70-kiloisella 10 000 askeleen päivä tuo siis perustason päälle noin 0,38 × 70 × 5 = 133 kcal.</p>
+    <p>Samaa liikettä ei lasketa kahteen kertaan. Jos askelmäärä tulee älykellosta, siitä vähennetään juoksun, pelien ja kävelyn askeleet, koska ne lasketaan jo lajina. Jos askelmittari mittaa koko päivän, siitä vähennetään myös työvuoron arvioidut askeleet, koska työn kävely sisältyy jo työn tasoon.</p>
+<p>Arviot 8 tunnin vuorolle ovat tosi kevyessä työssä noin 1 500, kevyessä 4 000, raskaassa 9 000 ja tosi raskaassa 10 000 askelta.</p>
+    <p>Liikuntakortissa ja lomakkeessa näkyy erikseen lepokulutus, kevyt arki, työ, vapaa-ajan liikunta ja kokonaiskulutus kilokaloreina vuorokaudessa sekä näistä laskettu PAL. Tuloksena on henkilön oma liikuntakerroin, jolla kaikki annokset skaalataan. Jos et täytä liikuntatietoja, käytetään Perhe-välilehden liikuntatasoa.</p>
+    <p class="muted">Laskelma on arvio. Paras mittari on oma paino: jos se muuttuu ilman tavoitetta, kirjaa uusi paino, niin annokset korjautuvat.</p>
+  </div>
+</section>
+
+<section id="v-laatu" class="print">
+  <h2>Ravitsemuksen laatu</h2>
+  <p class="oma-sivu noprint"><a href="ravitsemuksen-laatu.html">Avaa omana sivuna →</a></p>
+  <div class="rel noprint"><a href="#vitamiinit" data-go="vitamiinit">Ravintoaineet</a><a href="#lista" data-go="lista">Ruokalista</a><a href="#tietoa" data-go="tietoa">Mihin tämä perustuu?</a></div>
+  <p class="cat-desc" style="margin-bottom:1rem">Tällä sivulla selitetään, mitä ruokalistan luvut, merkit ja pisteet tarkoittavat ja miten ne lasketaan.</p>
+  <div class="card">
+    <h3>Mitä ruokalistan yläosan luvut kertovat?</h3>
+    <p>Ruokalistan yläpuolella on kuusi lukua. Ne tiivistävät koko listan yhdellä silmäyksellä: mitä se maksaa, kattaako se ravintoaineiden tarpeen ja kuinka monipuolista ruoka on. Jokainen luku lasketaan samoista resepteistä ja raaka-aineista, joita ostoslista ja kokkausohjeet käyttävät, joten luvut kuvaavat juuri sitä ruokaa, jonka perhe syö.</p>
+    <p><b>Arvioitu hinta</b> on koko perheen ruokien yhteishinta valitulle jaksolle. Raaka-aineiden hinnat ovat S-kauppojen edullisimpien järkevien perustuotteiden kilohintoja, ja jokaisen henkilön annokset hinnoitellaan hänen omalla energiantarpeellaan. Edullisen tason viikkobudjetti lasketaan perheestä: aikuiselle 7,50 €, 10–17-vuotiaalle 7,00 € ja alle 10-vuotiaalle 5,50 € päivässä.</p>
+<p>Jos henkilö tarvitsee yli 2 600 kcal päivässä, hänen osuutensa kasvaa samassa suhteessa, ja jos hän syö lounaan muualla, osuus pienenee kotona syötävän ruoan mukaiseksi. Laadukkaan tason budjetti on 60 % suurempi. Laadukkaalla tasolla ostoslista näyttää S-kauppojen luomu-, riista- ja MSC-tuotteet niiden omilla hinnoilla ja pakkauskoilla.</p>
+<p>Jos luomuversiota ei myydä (esimerkiksi kalkkuna, osa sianlihasta ja pähkinät), käytetään perustason puhdasta tuotetta. Itse kirjoitettu summa ohittaa automaattisen budjetin. Punainen hinta tarkoittaa, että halvinkaan löydetty lista ei mahtunut budjettiin. Silloin näytetään halvin vaihtoehto, ja budjettia voi nostaa, aterioita vähentää tai omat marjat ja sienet merkitä ilmaisiksi.</p>
+    <p><b>Vitamiinit ja kivennäisaineet ruoasta</b> kertoo, kuinka suuri osa 22 ravintoaineen tarpeesta täyttyy viikon keskiarvona. Luku lasketaan ensin jokaiselle perheenjäsenelle erikseen: jokaisen ravintoaineen saanti jaetaan henkilön tarpeella, tulos katkaistaan 100 %:iin ja 22 ravintoaineen tulokset keskiarvotetaan. Lopuksi perheenjäsenten luvut keskiarvotetaan.</p>
+<p>Katkaisu on tärkeä, koska ilman sitä runsas C-vitamiini voisi peittää esimerkiksi jodin puutteen. Laskelmaan sisältyy päivittäinen D-vitamiinilisä, josta kerrotaan tarkemmin alempana.</p>
+    <p><b>Reseptien pisteet</b> ovat listan reseptien keskimääräiset pisteet asteikolla 0–100. Ne kuvaavat yksittäisiä reseptejä, ja niiden laskutapa selitetään tämän sivun lopussa. <b>Eri kasvilajeja</b> kertoo, montako eri kasvikunnan raaka-ainetta (kasvikset, juurekset, marjat, hedelmät, viljat, palkokasvit, pähkinät ja siemenet) viikon aikana syödään. Tavoite on 30 viikossa ja lyhyemmällä jaksolla samassa suhteessa vähemmän.</p>
+<p>Luku perustuu American Gut -hankkeen havaintoon, että vähintään 30 eri kasvia viikossa syövien suolistomikrobisto oli monimuotoisempi kuin alle 10 kasvia syövien. Eri kasvien kuidut ja kasviyhdisteet ruokkivat eri bakteerilajeja. <span class="muted"><a href="https://journals.asm.org/doi/10.1128/msystems.00031-18" target="_blank" rel="noopener">American Gut Project, mSystems 2018</a></span></p>
+    <p><b>Ravitsemuksellinen laatu</b> on koko listan arvosana 0–100, joka lasketaan jokaiselle perheenjäsenelle erikseen ja näytetään perheen keskiarvona. Asteikko on 90 tai yli erinomainen, 80–89 hyvä, 70–79 kohtalainen ja alle 70 heikko. Pisteytys on tarkoituksella tiukka: tavallinen hyvä lista saa noin 70–85 pistettä, ja yli 90 pistettä vaatii, että lähes kaikkia ravintoaineita saadaan selvästi yli tarpeen.</p>
+<p>Laskutapa selitetään alempana. <b>Kala-ateriat ja lisätty sokeri</b> -luvussa kalaa tavoitellaan 1–2 kertaa viikossa, koska kala on ruokavalion tärkein EPA- ja DHA-rasvahappojen, D-vitamiinin, jodin ja seleenin lähde. Lisätyn sokerin määrä on aina 0 g, koska yhdessäkään reseptissä ei ole sokeria, siirappia, hunajaa eikä makeutettuja tuotteita.</p>
+  </div>
+  <div class="card">
+    <h3>Perheenjäsenten kortit päivän alla</h3>
+    <p>Jokaisen päivän alla on kortti jokaiselle perheenjäsenelle. Kortissa näkyy henkilön päivän energia ja proteiini sekä tila, joka kertoo, täyttyykö hänen tarpeensa. Kun klikkaat korttia, se avautuu, ja näet tarkemmat tiedot, puuttuvat ravintoaineet ja hänen omat annoskokonsa.</p>
+<p>Annokset vaihtelevat henkilöittäin, koska jokainen resepti skaalataan syöjän energiantarpeen mukaan: sama keitto on lapselle pienempi ja raskasta työtä tekevälle isompi.</p>
+    <p>Tila valitaan kahdesta eri aikajänteestä. Proteiini ja kuitu tarkistetaan päivittäin, koska elimistö ei varastoi proteiinia eikä kuitua, ja suolisto hyötyy tasaisesta kuidun saannista. Vitamiinit ja kivennäisaineet tarkistetaan viikon keskiarvona, koska elimistö varastoi niitä.</p>
+<p>Esimerkiksi A-, D- ja B12-vitamiinia on maksassa ja rasvakudoksessa viikkojen tai kuukausien varasto, joten yksittäisen päivän vajaus ei aiheuta puutetta. Raja on molemmissa 90 % tarpeesta, koska ravintoarvot ovat keskiarvoja ja tuotteiden todellinen pitoisuus vaihtelee tätä enemmän.</p>
+    <ul>
+      <li><b style="color:var(--ok)">✓ Kunnossa:</b> proteiinia ja kuitua tulee tänään vähintään 90 % tarpeesta, kaikki 22 vitamiinia ja kivennäisainetta täyttyvät viikon keskiarvona eikä mikään ylitä turvallista ylärajaa.</li>
+      <li><b style="color:#8a6400">D-vitamiini:</b> kaikki muu on kunnossa, mutta D-vitamiinia jää alle tarpeen. Sitä saa ruoasta riittävästi vain syömällä rasvaista kalaa useita kertoja viikossa. Loka–maaliskuussa iho ei tuota D-vitamiinia, joten silloin D-vitamiinilisä on perusteltu.</li>
+      <li><b style="color:var(--warn)">! vajaa:</b> jotain jää alle 90 %:n tarpeesta. Luku kertoo, montako asiaa jää vajaaksi. Avatusta kortista näet, mitä, montako prosenttia ja mistä ruoista sitä saa.</li>
+      <li><b>! liikaa:</b> A-vitamiinin (retinolin), kuparin tai seleenin viikon keskiarvo on yli 10 % turvallisen ylärajan yli. Sinkkiä ei merkitä tähän, koska lasten sinkin yläraja ylittyy lihapainotteisessa ruoassa helposti, eikä ruoan sinkistä tunneta haittoja; se näkyy Ravintoaineet-välilehden ylärajataulukossa. Tämä tila ohittaa muut, koska liiallinen saanti on vakavampi asia kuin pieni vajaus.</li>
+    </ul>
+    <p><b>D-vitamiinilisä on laskettu mukaan.</b> Ruoasta D-vitamiinia saa merkittävästi vain kalasta, D-vitaminoidusta maidosta ja kananmunasta, joten laskelmaan lisätään Ruokaviraston suosittelema päivittäinen annos: 1–17-vuotiaille 7,5 µg, aikuisille 10 µg ja 75 vuotta täyttäneille 20 µg. Lisä otetaan huomioon myös ylärajoissa.</p>
+<p>Siksi D-vitamiinin tila näkyy käytännössä vain silloin, kun ruoasta tulee hyvin vähän D-vitamiinia. Ravintoaineet-välilehdellä näkyy erikseen, paljonko D-vitamiinista tulee ruoasta ja paljonko purkista.</p>
+    <p><b>Mistä tarve tulee?</b> Energian tarve lasketaan iästä, sukupuolesta, pituudesta, painosta, työstä ja liikunnasta, ja laskentakaavat selitetään sivulla <a href="#tietoa" data-go="tietoa">Mihin tämä perustuu?</a>. Vitamiinien ja kivennäisaineiden tarve tulee iän ja sukupuolen mukaisista tarvetaulukoista: pohjoismaisista ravitsemussuosituksista (NNR2023) ja Euroopan elintarviketurvallisuusviranomaisen EFSA:n viitearvoista pyöristettyinä.</p>
+<p>Jos henkilö syö lounaan koulussa, päiväkodissa tai työpaikkaruokalassa, hänen kotiaterioidensa kuuluu kattaa vain noin 71 % päivän tarpeesta, koska lounaan osuus päivän energiasta on 29 %. Silloin myös hänen vitamiini-, proteiini-, kuitu- ja natriumtavoitteensa pienenevät samassa suhteessa, eikä kotiruokaa mitoiteta liian suureksi. Lounaan paikka valitaan jokaiselle perheenjäsenelle erikseen.</p>
+  </div>
+<div class="card">
+    <h3>Terveellisyys osa-alueittain</h3>
+    <p>Ravintoaineet-välilehdellä ruokalistan terveellisyys arvioidaan yhdeksänä erillisenä osa-alueena. Jokainen saa liikennevalon: vihreä tarkoittaa kunnossa, keltainen lähes ja punainen parannettavaa. Osa-alueita ei lasketa yhteen, koska hyvä tulos yhdessä ei korvaa puutetta toisessa. Runsas kuitu ei esimerkiksi auta, jos natriumia on liikaa. Taulukko näyttää siksi heti, mikä osa listasta kaipaa korjausta.</p>
+    <p>Arvio tehdään koko ruokalistan keskiarvosta jokaiselle perheenjäsenelle erikseen. Tavoitteet on mitoitettu henkilön omaan energiantarpeeseen ja ikään, joten pienen lapsen ja aikuisen miehen raja-arvot ovat erisuuruiset.</p>
+    <ul>
+      <li><b>Mikroravinteiden riittävyys:</b> 22 vitamiinia ja kivennäisainetta suhteessa henkilön viitearvoon (NNR2023, EFSA, pyöristetty). Vihreä, kun kaikki ovat vähintään 90 % viitearvosta viikon keskiarvona, ja keltainen, kun vajaita on enintään kaksi. Samassa rivissä näytetään raudan määrä ja siitä hemiraudan osuus.</li>
+      <li><b>Proteiinin riittävyys ja laatu:</b> määrä suhteessa tarpeeseen sekä lähteet. Täydellistä proteiinia, jossa on kaikki välttämättömät aminohapot hyvin imeytyvässä muodossa, saa lihasta, kalasta, kananmunista ja maitotuotteista. Vihreä vaatii, että tarve täyttyy kokonaan ja vähintään puolet proteiinista tulee näistä lähteistä. Keltainen riittää, kun tarpeesta täyttyy 90 %.</li>
+      <li><b>Kuidun määrä ja laatu:</b> määrä sekä se, tuleeko kuitu useasta lähteestä (täysjyvä, palkokasvit, kasvikset ja marjat, pähkinät). Eri kuidut ruokkivat eri suolistobakteereja. Vihreä vaatii vähintään 95 % kuitutavoitteesta ja sen, että vähintään kolmesta lähteestä tulee kustakin vähintään 15 % kuidusta.</li>
+      <li><b>Rasvahappojen koostumus:</b> tyydyttynyttä rasvaa alle 10 % energiasta, rasvaa yhteensä 25–40 % energiasta, kalan EPA+DHA-rasvahappoja vähintään 90 % tarpeesta ja monityydyttymättömiä rasvahappoja vähintään 4 % energiasta. Keltainen sallii tyydyttynyttä rasvaa 12 %:iin asti ja kokonaisrasvaa 20–42 % energiasta.</li>
+      <li><b>Kasvikunnan tuotteiden monipuolisuus:</b> kasviksia, hedelmiä ja marjoja vähintään 500 g päivässä (perunaa ei lasketa) ja noin 30 eri kasvia viikossa. Grammatavoite pienenee energiantarpeen mukana, kun henkilö tarvitsee alle 2 400 kcal päivässä, joten pienelle lapselle ei aseteta aikuisen määrää.</li>
+      <li><b>Natriumin määrä:</b> enintään 2 000 mg päivässä (5 g suolaa); isoilla syöjillä ja paljon liikkuvilla raja nousee energian mukana enintään 2 600 mg:aan. Alle 6-vuotiaiden raja on 1 200 mg ja 6–9-vuotiaiden 1 600 mg. Lukuun lasketaan raaka-aineiden oma natrium (esim. leipä, juusto ja säilykkeet) sekä kevyt suolaus: noin 0,5 g suolaa pääruoka-annokseen. Keltainen sallii enintään 25 % ylityksen.</li>
+      <li><b>Lisätyn sokerin määrä:</b> resepteissä ei ole sokeria, siirappia, hunajaa eikä makeutettuja tuotteita, joten määrä on 0 g. Vertailuksi näytetään suositusten yläraja, alle 10 % energiasta.</li>
+      <li><b>Ruoan energiatiheys:</b> energiaa 100 grammassa syötyä ruokaa. Kun energiatiheys on alle 125 kcal / 100 g, ruoka täyttää hyvin ilman ylimääräistä energiaa, koska vatsan täyttymisen tunne riippuu pitkälti syödyn ruoan määrästä. Keltainen raja on 160 kcal / 100 g. Puurojen, riisin, pastan ja palkokasvien paino lasketaan kypsänä, ja juomat jätetään laskusta pois.</li>
+      <li><b>Pitkäaikainen monipuolisuus:</b> eri pääruokien ja proteiinilähteiden määrä koko jakson ajalta ja se, kuinka usein sama resepti toistuu. Vihreä vaatii, että vähintään 80 % pääaterioista on eri ruokia ja viikon listalla on vähintään viisi eri proteiinilähdettä. Mitä pidempi ruokalista, sitä enemmän tämä painaa.</li>
+    </ul>
+    <p class="muted">Liikennevalot kertovat tilanteen, mutta ne eivät yksin ohjaa listan valintaa. Generaattori valitsee listan ravitsemuksellisen laadun, reseptien pisteiden ja natriumin perusteella, ja rasvan, tyydyttyneen rasvan ja ylärajojen ylitykset ovat sille lähes ehdottomia esteitä. Osa-alueiden tiedot tulevat suoraan reseptien raaka-aineista, ja ne näkyvät Ravintoaineet-välilehdellä.</p>
+  </div>
+<div class="card">
+    <h3>Ravitsemuksellinen laatu (0–100)</h3>
+    <p>Ravitsemuksellinen laatu kokoaa ruokalistan yhdeksi luvuksi, jotta eri listoja voi verrata keskenään. Pisteet lasketaan jokaiselle perheenjäsenelle erikseen hänen omista tarpeistaan, ja ruokalistan yläosassa näkyy perheen keskiarvo. Kahdeksan osa-aluetta tuottaa yhteensä 100 pistettä. Jokainen osa-alue antaa pisteitä liukuvasti, joten pieni parannus näkyy pisteissä heti eikä vasta jonkin rajan ylittyessä.</p>
+    <ul>
+      <li><b>Ravintoaineiden riittävyys ja tiheys (20 p):</b> 22 vitamiinia ja kivennäisainetta suhteessa viitearvoon. 40 % pisteistä tulee siitä, kuinka moni ravintoaine täyttyy kokonaan, ja 60 % ravinnetiheydestä, jossa saantia palkitaan aina 200 %:iin asti tarpeesta. Tiheys palkitsee ruokaa, joka antaa paljon ravintoaineita energiamäärään nähden.</li>
+      <li><b>Proteiinin laatu ja riittävyys (15 p):</b> 8 pistettä määrästä suhteessa tarpeeseen ja 7 pistettä siitä, että vähintään 60 % proteiinista tulee lähteistä, joissa on kaikkia välttämättömiä aminohappoja (liha, kala, munat ja maitotuotteet). Lihan tai kasvisten määrä yli tämän ei nosta pisteitä.</li>
+      <li><b>Rasvahappojen kokonaisuus (15 p):</b> 5 pistettä tyydyttyneen rasvan määrästä (täydet pisteet enintään 12 %:lla energiasta, nolla 15 %:lla), 3 pistettä kokonaisrasvan pysymisestä välillä 25–40 % energiasta, 4 pistettä kalan EPA+DHA-rasvahapoista ja 3 pistettä välttämättömistä monityydyttymättömistä rasvahapoista (täydet pisteet 5 %:lla energiasta).</li>
+      <li><b>Prosessointiaste ja haitta-aineet (10 p):</b> kuinka suuri osa energiasta tulee käsittelemättömistä tai vähän käsitellyistä raaka-aineista. Leipä, juusto, hapatetut maitotuotteet, voi, öljy ja säilykkeet ovat perinteisesti käsiteltyjä, ja niiden energia lasketaan 80 %:n painolla. Savustettu kala lasketaan käsitellyksi 40 %:n painolla. Lisäksi pisteistä vähennetään jokaisesta viikon tonnikala-, savulohi- ja riisiateriasta, koska niissä on elohopeaa, PAH-yhdisteitä tai arseenia.</li>
+      <li><b>Kasvikunnan määrä ja monipuolisuus (10 p):</b> 5 pistettä kasvisten, juuresten, marjojen, hedelmien ja sienten grammamäärästä (täydet pisteet noin 800 g:lla päivässä 2 400 kcal:n syöjällä) ja 5 pistettä eri kasvien määrästä viikossa.</li>
+      <li><b>Kuitu ja suolisto (10 p):</b> 6 pistettä kuidun määrästä suhteessa tavoitteeseen ja 4 pistettä siitä, tuleeko kuitu kaikista neljästä lähteestä.</li>
+      <li><b>Monipuolisuus ja toteutettavuus (10 p):</b> eri pääruoat, eri proteiinilähteet (täydet pisteet viidellä) ja se, että ruoanlaitto vie arjessa kohtuullisen ajan. Kun pääruokien valmistusaika on keskimäärin enintään 45 minuuttia, aikapisteet ovat täydet.</li>
+      <li><b>Natrium (10 p):</b> täydet pisteet, kun natriumia on enintään 75 % henkilön rajasta, ja nolla pistettä, kun rajaa ylitetään 50 %.</li>
+    </ul>
+    <h3>Miten generaattori valitsee listan?</h3>
+    <p>Generaattori arpoo kymmeniä ehdokaslistoja samoilla säännöillä: viikon liharuokien jako, toistorajat, sesongit, allergiat ja inhokit. Jokaiselle ehdokkaalle lasketaan arvo, jossa ravitsemuksellinen laatu painaa 80 % ja reseptien pisteet 20 %. Arvosta vähennetään natriumin ylitys ja raja-arvojen ylitykset.</p>
+<p>Budjettiin mahtuvista ehdokkaista valitaan satunnaisesti yksi parhaan viidenneksen joukosta, jotta lista ei ole joka kerta sama. Jos budjettiin ei mahdu tarpeeksi listoja, seuraavilla kierroksilla painotetaan yhä enemmän edullisia reseptejä.</p>
+    <p>Valinnan jälkeen tulee korjausvaihe. Siinä aamu-, väli- ja iltapaloja vaihdetaan yksi kerrallaan, ja pääruokia vaihdetaan saman liharyhmän sisällä, jos vaihto parantaa viikon ravintoaineiden riittävyyttä. Vaihto hyväksytään vain, jos budjetti ei ylity eikä samaa ruokaa tule peräkkäisinä päivinä.</p>
+    <p><b>Raja-arvot ovat lähes ehdottomia.</b> Rasvaa pitää olla 25–40 % ja tyydyttynyttä rasvaa alle 10 % energiasta, kuten pohjoismaiset ravitsemussuositukset 2023 (NNR2023) linjaavat. Laskennassa rajoihin on jätetty pieni turvamarginaali: ylitykseksi lasketaan jo yli 39 % rasvaa, alle 26 % rasvaa tai yli 9,5 % tyydyttynyttä rasvaa.</p>
+<p>Samoin A-vitamiinin (retinolin), kuparin, sinkin ja seleenin turvallisia ylärajoja (UL, tolerable upper intake level eli suurin päivittäinen saanti, josta ei pitkäaikaisesti arvioida aiheutuvan haittaa) valvotaan 97 %:n kohdalla.</p>
+<p>Ylitys painaa valinnassa enemmän kuin minkään vitamiinin vajaus, koska liian suuri saanti voi olla haitallista, ja sydän- ja verisuoniterveys menee yksittäisen ravintoaineen edelle. Ylärajat ovat ikäryhmittäin, ja alin ryhmä on 3-vuotiaat, koska ruokalista on tarkoitettu 3 vuotta täyttäneille.</p>
+    <p>Erikseen näytetään <b>hinta</b>, <b>suomalaisuus</b>, <b>valmistamisen helppous</b> ja <b>makumieltymykset</b> (perheen suosikit). Ne eivät vaikuta terveellisyyspisteisiin, joten halpa hinta ei tee ruoasta terveellisempää. Suomalaisuus kertoo, kuinka suuri osa aterioista on tuttua suomalaista kotiruokaa, ja helppous kertoo aterioiden keskimääräisestä valmistusajasta.</p>
+    <p><b>Rauta:</b> lihan, maksan ja kalan raudasta noin 40 % on hemirautaa, joka imeytyy selvästi paremmin kuin kasvikunnan ei-hemirauta. Hemiraudan määrä näytetään arviona, ei tarkkana imeytyneenä määränä, koska imeytyminen riippuu myös ihmisen rautavarastoista ja aterian muista aineista. Esimerkiksi C-vitamiini parantaa ei-hemiraudan imeytymistä, ja maidon kalsium heikentää sitä.</p>
+    <p><b>Maksa</b> on yksi ravinnetiheimmistä ruoista, mutta siinä on erittäin paljon A-vitamiinia. Siksi maksaruokaa tulee listalle enintään kerran kahdessa viikossa, lapsiperheissä enintään kerran kuukaudessa, maksaruoan tähteitä ei syödä seuraavana päivänä, eikä maksaa tule lainkaan, jos perheessä on raskaana oleva.</p>
+<p>Ylärajoja laskettaessa maksa-aterian A-vitamiini ja kupari jaetaan tälle kahden viikon tai kuukauden jaksolle, koska merkitystä on pitkän ajan keskimääräisellä saannilla eikä yksittäisellä päivällä.</p>
+  </div>
+<div class="card">
+    <h3>Reseptin pisteet (0–100)</h3>
+    <p class="muted">Reseptilistan pisteet kuvaavat yksittäistä reseptiä, eivät koko ruokavaliota.</p>
+    <p>Reseptin pisteet lasketaan yhden aikuisen perusannoksesta. Ne auttavat vertaamaan reseptejä keskenään reseptilistalla, ja ruokalistan valinnassa ne painavat 20 %. Pisteet koostuvat neljästä osasta. Väri kertoo tason: vihreä on vähintään 75, keltainen 60–74 ja punainen alle 60 pistettä.</p>
+    <ul>
+      <li><b>Puhtaus &amp; pitkäikäisyys (40 p):</b> kuitua 1 000 kcal:a kohden (täydet 15 pistettä 14 g:lla), kasviksia, marjoja ja palkokasveja (täydet 10 pistettä 300 g:lla), pehmeän ja kovan rasvan suhde (täydet 10 pistettä, kun tyydyttynyttä rasvaa on enintään 15 % rasvasta, nolla 50 %:lla) sekä 5 pistettä siitä, ettei reseptissä ole kiellettyjä raaka-aineita.</li>
+      <li><b>Edullisuus (30 p):</b> aikuisen annoksen hinta. Pääruoassa noin 1,5 € tai vähemmän antaa täydet pisteet ja 4,5 € nolla, aamupalassa raja on 0,6–2 € ja välipalassa 0,4–1,5 €.</li>
+      <li><b>Suomalainen maku (20 p):</b> tuttu kotiruoka saa 20 pistettä, perusraaka-aineista tehty mutta uudempi maku 12 pistettä.</li>
+      <li><b>Suolisto (10 p):</b> 5 pistettä fermentoidusta raaka-aineesta (hapankaali, suolakurkku, piimä, jogurtti tai viili) ja pisteen jokaisesta eri kasvilajista viiteen asti.</li>
+    </ul>
+    <p class="muted">Ravintoarvot ovat Finelin (THL, julkaisu 20, CC BY 4.0) virallisia arvoja, koliinia lukuun ottamatta, ja hinnat perustuvat S-kauppojen edullisimpiin järkeviin perustuotteisiin (vertailuhinnat €/kg, marraskuu 2026). Hinnat vaihtelevat kaupoittain ja tarjousten mukaan. Molempia voi muokata koodin <code>ING</code>-taulukossa. Sovellus ei korvaa lääkärin tai ravitsemusterapeutin ohjausta.</p>
+  </div>
+</section>
+
+<section id="v-tietoa" class="info">
+  <h2>Mihin tämä perustuu?</h2>
+  <p class="oma-sivu noprint"><a href="mihin-tama-perustuu.html">Avaa omana sivuna →</a></p>
+  <div class="rel noprint"><a href="#laatu" data-go="laatu">Ravitsemuksen laatu</a><a href="#artikkelit" data-go="artikkelit">Artikkelit</a><a href="#juomat" data-go="juomat">Juomat</a></div>
+  <div class="card">
+    <h3>Vitruvius ja da Vinci</h3>
+    <p>Vitruvius oli roomalainen arkkitehti (1. vuosisata eaa.), jonka mukaan hyvä rakennus on <b>kestävä (firmitas), käyttökelpoinen (utilitas) ja kaunis (venustas)</b>. Leonardo da Vinci piirsi noin vuonna 1490 kuuluisan <i>Vitruviuksen miehen</i> Vitruviuksen ihmisen mittasuhteita koskevan tekstin pohjalta.</p>
+<p>Tämä sovellus käyttää samaa ajatusta lautasella: rakenne tulee proteiinista ja kuidusta, käytännöllisyys edullisuudesta ja kauneus mausta.</p>
+    <p><b>Rehellisesti kultaisesta leikkauksesta:</b> kultaisen leikkauksen (1,618) yhteys da Vincin piirrokseen on pitkälti myöhempää tulkintaa. Sillä ei ole ravitsemustieteellistä perustaa, eikä mikään luku tee ruoasta terveellisempää. Siksi annokset lasketaan alla mainituilla tutkituilla kaavoilla. Logon ympyrä ja neliö ovat kunnianosoitus piirrokselle.</p>
+  </div>
+  <div class="card">
+    <h3>Miten aikuisen energiantarve lasketaan?</h3>
+    <p>Energiantarve lasketaan kahdessa vaiheessa. Ensin arvioidaan perusaineenvaihdunta eli lepokulutus: energia, jonka elimistö kuluttaa levossa sydämen, aivojen, hengityksen ja lämmöntuoton ylläpitämiseen. Aikuisilla se on yleensä suurin osa koko päivän kulutuksesta. Sitten lepokulutus kerrotaan liikuntakertoimella, joka kuvaa, kuinka paljon enemmän energiaa päivän työ, arki ja liikunta vievät.</p>
+    <p>Aikuisten lepokulutus lasketaan <b>Mifflin–St Jeor -kaavalla</b>. Mark Mifflin ja Sachiko St Jeor työryhmineen mittasivat vuonna 1990 julkaistussa tutkimuksessa 498 terveen 19–78-vuotiaan naisen ja miehen lepokulutuksen epäsuoralla kalorimetrialla eli hengityskaasuista. Mukana oli sekä normaalipainoisia että lihavia.</p>
+<p>Mittauksista johdettu kaava on miehillä 10 × paino (kg) + 6,25 × pituus (cm) − 5 × ikä (v) + 5 ja naisilla sama −161. Samassa tutkimuksessa vanha, vuodelta 1919 peräisin oleva Harris–Benedict-kaava yliarvioi mitatun lepokulutuksen 5 %:lla. Mifflin–St Jeor on siksi yleisesti käytetty kaava aikuisille, ja se kehitettiin myös ylipainoisten mittauksista.</p>
+<p>Kaava antaa keskiarvon: yksittäisen ihmisen todellinen kulutus voi poiketa siitä, esimerkiksi jos lihasmassaa on keskimääräistä enemmän. <span class="muted"><a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" target="_blank" rel="noopener">Mifflin ym. 1990, Am J Clin Nutr</a></span></p>
+    <p><b>Liikuntakerroin (PAL, physical activity level)</b> on koko vuorokauden energiankulutus jaettuna lepokulutuksella. Kerroin 1,4 tarkoittaa, että päivän kulutus on 40 % lepokulutusta suurempi, mikä vastaa istumatyötä ja kevyttä arkea. Sovellus laskee kertoimen työn raskaudesta (5 tasoa, työpäivät ja vuoron pituus), askelista ja vapaa-ajan lajeista.</p>
+<p>Työpäivän kertoimet 1,4 (tosi kevyt), 1,6 (kevyt), 1,85 (raskas) ja 2,2 (tosi raskas) on sovitettu YK:n elintarvike- ja maatalousjärjestön, Maailman terveysjärjestön ja YK:n yliopiston (FAO/WHO/UNU) vuoden 2001 elämäntapaluokkiin: kevyt tai istuva 1,40–1,69, kohtalaisen aktiivinen 1,70–1,99 ja raskas 2,00–2,40. Vapaapäivät ja työtön arki lasketaan kevyenä arkena (1,4).</p>
+<p>Perustasoon sisältyy noin 5 000 askelta päivässä, ja sen ylittävät askeleet lisätään erikseen. Vapaa-ajan lajien kulutus lasketaan MET-arvoista (metabolinen ekvivalentti), jotka kertovat, montako kertaa enemmän energiaa laji kuluttaa kuin lepo. Lopullinen kerroin rajataan välille 1,3–2,5.</p>
+    <p>Esimerkiksi 35-vuotiaan 90 kg:n ja 180 cm:n miehen kulutus on tosi raskaassa työssä (5 × 8 h) noin 3 650 kcal ja tosi kevyessä työssä noin 2 600 kcal vuorokaudessa ennen vapaa-ajan liikuntaa. Ero, noin 1 000 kcal päivässä, vastaa kokonaista ateriaa, ja siksi työn raskaus kysytään erikseen. Liikunnan laskentaa käsitellään tarkemmin sivulla <a href="liikunta.html">Liikunta ja pitkäikäisyys</a>. <span class="muted"><a href="https://www.fao.org/4/y5686e/y5686e07.htm" target="_blank" rel="noopener">FAO/WHO/UNU 2001: Human energy requirements</a></span></p>
+  </div>
+  <div class="card">
+    <h3>Lapset ja nuoret: Schofieldin kaava</h3>
+    <p>Mifflin–St Jeor on kehitetty aikuisilla, eikä se sovi kasvavalle lapselle. Alle 18-vuotiaiden lepokulutus lasketaan siksi <b>Schofieldin kaavalla</b>. Brittiläinen W. N. Schofield kokosi vuonna 1985 julkaistussa katsauksessaan 50 vuoden ajalta julkaistut lepokulutuksen mittaukset, karsi niistä tilastollisesti epäluotettavat ja laski jäljelle jääneistä aineistoista ikäryhmä- ja sukupuolikohtaiset kaavat.</p>
+<p>FAO/WHO/UNU otti kaavat käyttöön energiantarpeen laskennassa, ja niitä käytetään edelleen laajasti lapsille. <span class="muted"><a href="https://pubmed.ncbi.nlm.nih.gov/4044297/" target="_blank" rel="noopener">Schofield 1985, Hum Nutr Clin Nutr</a></span></p>
+    <p>Sovellus käyttää Schofieldin painoon perustuvia kaavoja kahdessa ikäryhmässä, 3–9-vuotiaille ja 10–17-vuotiaille, erikseen tytöille ja pojille. Esimerkiksi 3–9-vuotiaan pojan lepokulutus on 22,7 × paino (kg) + 504 kcal. Lepokulutus kerrotaan liikuntakertoimella samalla tavalla kuin aikuisilla, ja koululaisilla työn tilalla on koulupäivä.</p>
+<p>Alaikäisten tavoite on aina ylläpito: sovellus ei laske lapselle laihdutus- eikä lihasmassatavoitetta, koska kasvava lapsi tarvitsee energiaa kasvuun.</p>
+    <p><b>Alin ikä on 3 vuotta.</b> Alle 3-vuotiaan ravinnontarve ja ruoan rakenne eroavat niin paljon perheen ruoasta, että hänen ruokailussaan kannattaa seurata neuvolan suosituksia. Myös turvallisten ylärajojen ikäryhmät alkavat sovelluksessa 3 vuodesta.</p>
+  </div>
+  <div class="card">
+    <h3>Laihdutus, lihasmassa ja kehonkoostumus</h3>
+    <p>Aikuinen voi valita neljästä tavoitteesta. <b>Ylläpito</b> pitää energian kulutuksen suuruisena. <b>Laihdutus</b> tehdään valitulla tahdilla 0,25–1 kg viikossa. Yksi kilo kehon rasvakudosta vastaa noin 7 700 kcal, joten 0,5 kg viikossa vaatii noin 550 kcal vajetta päivässä. Vaje on kuitenkin enintään 30 % kulutuksesta, eikä energiaa lasketa lepokulutuksen alle (naisilla vähintään 1 200 ja miehillä 1 500 kcal).</p>
+<p>Liian suuri vaje vie rasvan lisäksi lihasta ja vaikeuttaa ravintoaineiden saamista ruoasta. Nopein tahti on käytössä vain, kun BMI on vähintään 30, ja yli 70-vuotiailla tahti on enintään 0,5 kg viikossa, koska ikääntyneellä lihasmassan menetys heikentää toimintakykyä.</p>
+    <p><b>Lihasmassan kasvatus</b> lisää energiaa 10 % (200–400 kcal), koska uuden lihaskudoksen rakentaminen vaatii pientä ylijäämää. Ylijäämä hyödyttää vain, jos samalla tehdään voimaharjoittelua. <b>Kehonkoostumus</b> tarkoittaa rasvan vähentämistä ja lihaksen lisäämistä samanaikaisesti: energiaa vähennetään 10 % (normaalipainoisella 5 %, enintään 400 kcal), ja proteiinia on runsaasti.</p>
+<p>Paino muuttuu hitaasti, joten edistystä kannattaa seurata vyötärönympäryksestä. Raskaana tai imettäessä ja alle 18-vuotiailla tavoite on aina ylläpito.</p>
+  </div>
+  <div class="card">
+    <h3>Proteiini: paljonko ja miksi enemmän kuin vähimmäistarve?</h3>
+    <p>Aikuisen proteiinin vähimmäistarve on WHO:n, FAO:n ja YK:n yliopiston arvion mukaan noin 0,83 g painokiloa kohden päivässä. Luku on typpitasapainotutkimuksiin perustuva määrä, jolla lähes kaikki terveet aikuiset pysyvät tasapainossa. Se ei kuitenkaan ole lihasmassan, kylläisyyden tai ikääntymisen kannalta paras määrä, joten sovellus käyttää varmuusmarginaalia.</p>
+    <ul>
+      <li><b>Aikuiset:</b> 1,1 g/kg.</li>
+      <li><b>Yli 65-vuotiaat:</b> 1,2 g/kg, koska ikääntyessä lihas vastaa proteiiniin heikommin ja lihasmassa vähenee helposti.</li>
+      <li><b>Liikunnallisesti aktiiviset (PAL vähintään 1,75), laihduttajat ja muuta tavoitetta kuin ylläpitoa tavoittelevat:</b> 1,4 g/kg.</li>
+      <li><b>Voimaharjoittelijat (vähintään 60 min/vk):</b> 1,6 g/kg, laihduttavat tai lihasta kasvattavat voimaharjoittelijat 1,8 g/kg ja kehonkoostumusta muuttavat 2,0 g/kg.</li>
+      <li><b>Lapset ja nuoret:</b> noin 1,0 g/kg, ja vähintään 14-vuotiaat voimaharjoittelijat 1,4 g/kg.</li>
+    </ul>
+    <p>Voimaharjoittelijoiden 1,6 g/kg perustuu Mortonin ja työryhmän vuonna 2018 julkaistuun meta-analyysiin, joka yhdisti 49 satunnaistettua tutkimusta ja 1 863 osallistujaa. Siinä proteiinin saanti yli noin 1,6 g/kg päivässä ei enää lisännyt voimaharjoittelulla saavutettua rasvatonta massaa.</p>
+<p>Laihdutuksen ja kehonkoostumuksen suuremmat määrät perustuvat siihen, että energiavajeessa elimistö käyttää lihasproteiinia helpommin energiaksi, ja runsas proteiini auttaa säilyttämään lihakset. Helmsin ja työryhmän vuoden 2014 katsaus päätyi samaan suuntaan kilpailuun valmistautuvilla luonnollisilla kehonrakentajilla. <span class="muted"><a href="https://pubmed.ncbi.nlm.nih.gov/28698222/" target="_blank" rel="noopener">Morton ym. 2018, Br J Sports Med</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/24864135/" target="_blank" rel="noopener">Helms ym. 2014, J Int Soc Sports Nutr</a></span></p>
+    <p><b>Proteiinia on enintään 30 % energiasta.</b> Jos henkilön energiantarve on pieni, painokiloon perustuva tavoite veisi muuten tilan hiilihydraateilta ja nostaisi rasvan osuuden yli suositusten.</p>
+<p>Pohjoismaiset ravitsemussuositukset 2023 (NNR2023) suosittavat proteiinia 10–20 % energiasta, ja laihdutusruokavalioissa on tutkittu enintään noin 30 %:n osuuksia. Siksi proteiinitavoite on aina pienempi näistä kahdesta: g/kg-tavoite tai 30 % energiasta.</p>
+  </div>
+  <div class="card">
+    <h3>Rasva, kuitu ja turvalliset ylärajat</h3>
+    <p><b>Rasvaa on 25–40 % ja tyydyttynyttä rasvaa alle 10 % energiasta.</b> Rajat tulevat pohjoismaisista ravitsemussuosituksista 2023. Alaraja turvaa välttämättömien rasvahappojen ja rasvaliukoisten vitamiinien saannin, ja yläraja pitää ruokavalion energiatiheyden kohtuullisena. Tyydyttyneen rasvan raja perustuu siihen, että tyydyttynyt rasva nostaa veren LDL-kolesterolia, joka on sydän- ja verisuonitautien riskitekijä.</p>
+<p>Generaattori käsittelee näitä rajoja lähes ehdottomina: lista, jossa ne ylittyvät, karsiutuu valinnassa, vaikka sen vitamiinit olisivat paremmat. Rasvana käytetään pääosin oliiviöljyä, jonka rasvahapoista suurin osa on kertatyydyttymättömiä. <span class="muted"><a href="https://pub.norden.org/nord2023-003/" target="_blank" rel="noopener">Pohjoismaiset ravitsemussuositukset NNR2023</a></span></p>
+    <p><b>Kuitua</b> on naisille vähintään 25 g ja miehille vähintään 35 g päivässä pohjoismaisten ravitsemussuositusten mukaisesti. Lapsille tavoite on noin 3 g energiamegajoulea (MJ) kohden, eli se kasvaa lapsen energiantarpeen mukana, mutta ei ylitä aikuisen määrää. Esimerkiksi 6 MJ (noin 1 430 kcal) päivässä syövän lapsen tavoite on noin 18 g.</p>
+    <p><b>Turvalliset ylärajat (UL)</b> ovat suurimpia päivittäisiä saanteja, joista ei pitkäaikaisesti arvioida aiheutuvan haittaa. Sovellus valvoo A-vitamiinin (valmiin retinolin, ei kasvisten beetakaroteenin), kuparin, sinkin ja seleenin ylärajoja kuudessa ikäryhmässä 3-vuotiaista aikuisiin, ja niissä on mukana myös laskelmaan sisältyvä D-vitamiinilisä.</p>
+<p>Ylärajan ylitys painaa listan valinnassa enemmän kuin minkään vitamiinin vajaus. Tarkemmin luvuista kerrotaan sivulla <a href="ravitsemuksen-laatu.html">Ravitsemuksen laatu</a>.</p>
+  </div>
+  <div class="card">
+    <h3>Aterioiden osuudet ja lounas muualla</h3>
+    <p>Päivän energia jaetaan aterioille näin: aamupala 21 %, lounas 29 %, välipala 13 %, päivällinen 30 % ja iltapala 7 %. Jos osa aterioista jätetään pois listalta, jäljelle jäävien osuudet kasvavat samassa suhteessa, jotta päivän kokonaismäärä pysyy oikeana. Jokainen resepti skaalataan syöjän osuuden mukaan, joten sama ateria on perheenjäsenillä erikokoinen.</p>
+    <p>Lounaan paikka valitaan jokaiselle perheenjäsenelle erikseen. Jos henkilö syö lounaan koulussa, päiväkodissa tai työpaikkaruokalassa, hänen lounastaan ei lasketa ostoslistalle, ja hänen kotiaterioidensa kuuluu kattaa noin 71 % päivän tarpeesta (100 % − lounaan 29 %). Samassa suhteessa pienenevät myös hänen proteiini-, kuitu-, vitamiini- ja natriumtavoitteensa.</p>
+<p>Ilman tätä kotiruoka mitoitettaisiin koko päivälle, ja lounaan muualla syövä saisi liikaa energiaa. Kotiruoasta lounaan syövä, kotona tai eväänä töissä, saa lounaan listalta.</p>
+  </div>
+  <div class="card">
+    <h3>Ylipaino Suomessa ja miksi sillä on väliä</h3>
+    <p>THL:n FinTerveys 2017 -tutkimuksessa vähintään ylipainoisia (painoindeksi eli BMI vähintään 25) oli 30 vuotta täyttäneistä miehistä 72 % ja naisista 63 %, yhteensä noin 2,4 miljoonaa aikuista. Uusimmassa Terve Suomi 2023 -tutkimuksessa lihavuutta (BMI vähintään 30) oli 27 %:lla miehistä ja 30 %:lla naisista eli noin 1,2 miljoonalla aikuisella, ja keskimääräinen BMI ylitti ylipainon rajan.</p>
+<p>Lähes joka toinen aikuinen on vyötärölihava (miehillä vyötärö yli 100 cm, naisilla yli 90 cm). Painoindeksi lasketaan jakamalla paino (kg) pituuden (m) neliöllä. <span class="muted"><a href="https://www.julkari.fi/handle/10024/136223" target="_blank" rel="noopener">THL: FinTerveys 2017 (Raportti 4/2018)</a> · <a href="https://repo.thl.fi/sites/tervesuomi/ilmioraportit_2023/lihavuus.html" target="_blank" rel="noopener">THL: Terve Suomi 2023, lihavuus</a></span></p>
+    <p>Yleisyys ei tee lihavuudesta harmitonta. Lihavuus, etenkin vyötärölle kertynyt rasva, lisää tyypin 2 diabeteksen, kohonneen verenpaineen, sydän- ja verisuonitautien, rasvamaksan, uniapnean, nivelrikon ja monien syöpien riskiä.</p>
+<p>Vyötärön rasva on vaarallisempaa kuin esimerkiksi reisien, koska vatsaontelon sisäinen rasva on aineenvaihdunnallisesti aktiivista ja on yhteydessä insuliiniresistenssiin. Käypä hoito -suositus määrittelee lihavuuden pitkäaikaiseksi sairaudeksi. <span class="muted"><a href="https://www.kaypahoito.fi/hoi50124" target="_blank" rel="noopener">Käypä hoito: Lihavuus (aikuiset)</a></span></p>
+    <p><b>Mitä generaattori tekee:</b> henkilöä lisättäessä generaattori laskee BMI:n ja ehdottaa tavoitetta. Kun BMI on vähintään 25, se ehdottaa laihdutusta 0,5 kg viikossa ja ensimmäiseksi tavoitepainoksi 10 % pudotusta (ei kuitenkaan normaalipainon alle), koska jo 5–10 %:n laihtuminen parantaa verenpainetta, verensokeria ja kolesteroleja.</p>
+<p>Suosituksen saa käyttöön yhdellä napilla, ja sovellus arvioi, milloin tavoitepaino saavutetaan. Kun BMI on vähintään 30, se suosittelee lisäksi keskustelemaan terveydenhuollon kanssa. Ylläpitotavoitteella ruokalista pitää painon ennallaan, joten se ei yksin pudota painoa.</p>
+    <p><b>BMI:n rajat:</b> BMI ei erota lihasta rasvasta, joten lihaksikkaalla se voi näyttää ylipainoa. Vyötärönympärys on parempi mittari, koska se kertoo suoraan vatsan rasvasta: vyötärön pitäisi olla alle puolet pituudesta.</p>
+  </div>
+  <div class="card">
+    <h3>Ruoansulatus ja suolisto</h3>
+    <p><b>Kuitu</b> on hiilihydraattia, jota ihmisen omat entsyymit eivät pilko. Se kulkee paksusuoleen, jossa suolistobakteerit käyttävät sitä ravinnokseen ja tuottavat siitä lyhytketjuisia rasvahappoja, jotka ravitsevat suolen seinämää. Siksi jokainen resepti pisteytetään kuidun määrällä 1 000 kcal:a kohden: täydet pisteet saa 14 grammalla, mikä vastaa Yhdysvaltain ravitsemussuositusten kuituviitettä.</p>
+    <p><b>Monipuolisuus:</b> tutkimuksissa noin 30 eri kasvia viikossa on yhdistetty monimuotoisempaan suolistomikrobistoon. Eri kasvien kuidut ja kasviyhdisteet ovat ravintoa eri bakteerilajeille, joten kasvien kirjo merkitsee enemmän kuin yksittäisen kasviksen määrä. <span class="muted"><a href="https://journals.asm.org/doi/10.1128/msystems.00031-18" target="_blank" rel="noopener">American Gut Project, mSystems 2018</a></span> Sovellus laskee viikon kasvilajit (viljat, kasvikset, marjat, palkokasvit ja siemenet).</p>
+    <p><b>Fermentoidut ruoat</b>, kuten piimä, viili, jogurtti, hapankaali ja suolakurkku, tuovat maitohappobakteereita. Fermentointi eli käyminen on vanha säilöntätapa, jossa maitohappobakteerit muuttavat sokereita maitohapoksi. Reseptin pisteissä fermentoitu raaka-aine antaa lisäpisteitä.</p>
+    <p><b>Säännöllinen ateriarytmi</b> (3–4 tunnin välein), riittävä juominen ja rauhallinen pureskelu tukevat ruoansulatusta. Kun kuidun määrää lisätään, myös nesteen tarve kasvaa, koska kuitu sitoo vettä.</p>
+  </div>
+  <div class="card">
+    <h3>Ruoka-aineiden yhdistely ja lautanen</h3>
+    <p>Ruokalistan rakenne noudattaa joukkoa sääntöjä, jotka koskevat sitä, mitä samalla aterialla syödään, kuinka usein sama ruoka toistuu ja millainen yksittäinen lautanen on. Säännöt ovat aidosti luettelo, joten ne on koottu alle. Generaattori noudattaa niitä sekä ruokalistaa arpoessaan että korjausvaiheessa, jossa se vaihtaa aterioita ravintoaineiden parantamiseksi.</p>
+    <ul>
+      <li><b>Liha ja kala ilman hedelmiä:</b> hedelmät sulavat nopeammin kuin proteiini. Siksi liha- ja kalaruoissa ei ole hedelmiä, marjoja tai makeutusta. Esimerkiksi lihapullien kanssa tarjotaan porkkanaraastetta tai kurkkua puolukan sijaan.</li>
+      <li><b>Hedelmät omana välipalanaan:</b> hedelmät ja marjat syödään puuron kanssa tai omana välipalanaan, ei rahkan, raejuuston tai juuston kanssa. Happamia hedelmiä (appelsiini, puolukka, herukka) ja makeita hedelmiä (banaani) ei yhdistetä samalla aterialla.</li>
+      <li><b>Vähän maitoa pääruoan yhteydessä:</b> maidon kalsium heikentää raudan imeytymistä samalta aterialta. Liha- ja kalaruoissa on maitoa enintään 1 dl annosta kohti, ja ruokajuoma on vesi.</li>
+      <li><b>Viikon liharuoat:</b> seitsemää lämmintä ateriaa kohden 2× nauta (tai riista tai lammas), 2× kana, 2× sika ja 1× kala.</li>
+      <li><b>Kämmenmalli:</b> jokaisessa pääruoassa on vähintään kämmenen kokoinen proteiiniannos (noin 100 g lihaa tai kalaa) ja vähintään nyrkillinen kasviksia.</li>
+      <li><b>Kastikkeet itse:</b> ruskea kastike, sipulikastike, kantarellikastike ja valkokastike tehdään voista, jauhoista, maidosta tai vedestä. Ei kastikepohjia, liemikuutioita eikä E-koodeja.</li>
+      <li><b>Vaihtelua aamu- ja iltapaloihin:</b> puuroa on enintään kerran päivässä, ja puuron vilja vaihtelee: kaura, ohra, ruis, manna (myös vispipuuro), speltti sekä gluteenittomat tattari, hirssi ja kvinoa. Tuorepuuro turvotetaan illalla jääkaapissa. Smoothieita (jogurtti, marjat, kaurahiutaleet, pähkinät) on enintään yksi päivässä. Sama aamu-, väli- tai iltapala toistuu enintään kahdesti viikossa, ja neljän viikon aikana sama aamupala enintään kahdesti ja sama väli- tai iltapala enintään kolmesti.</li>
+      <li><b>Sama lämmin ruoka ei toistu neljän viikon sisällä,</b> ja edellisen listan ruoat jäävät seuraavalta listalta pois, kun budjetti sen sallii. Valittavana on 268 reseptiä: 131 lämmintä ruokaa, 74 aamupalaa ja 63 väli- tai iltapalaa.</li>
+      <li><b>Iltapala pitää nälän poissa:</b> iltapalassa on aina proteiinia (vähintään 15 % energiasta), esimerkiksi maitoon keitetty puuro, jogurtti, viili, kananmuna tai raejuusto. Pelkkä hedelmä ei ole iltapala. Iltapala on myös kevyt: hiilihydraatteja enintään 65 % energiasta eikä smoothieta, koska runsaasti sokeria ja vähän kuitua sisältävä ilta-ateria voi tehdä unesta katkonaisempaa. Smoothiet, hedelmäiset puurot ja hedelmät sopivat aamu- ja välipaloiksi.</li>
+      <li><b>Oma vatsa on paras mittari.</b> Jos jokin yhdistelmä turvottaa, merkitse raaka-aine inhokiksi, niin se jää pois.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Vitamiinit ja kivennäisaineet</h3>
+    <p>Seurannassa on 22 ravintoainetta: A-, D-, E-, K-, C-vitamiini, B1 (tiamiini), B2 (riboflaviini), B3 (niasiini), B6, B12, folaatti, koliini, kalsium, fosfori, rauta, sinkki, kupari, magnesium, kalium, jodi, seleeni ja kalan omega-3-rasvat (EPA+DHA).</p>
+<p>Lisäksi natriumille on yläraja. Valinta kattaa ne ravintoaineet, joiden saanti vaihtelee ruokavalion mukaan eniten. Muut, kuten biotiini, pantoteenihappo ja mangaani, täyttyvät tyypillisesti monipuolisella ruokavaliolla.</p>
+    <p>Tavoitteet ovat ihmisen fysiologisia ravintoainetarpeita iän ja sukupuolen mukaan. Lukuarvot on otettu tutkimuksiin perustuvista tarvetaulukoista (pohjoismaiset ravitsemussuositukset NNR2023 ja Euroopan elintarviketurvallisuusviranomainen EFSA) pyöristettyinä, eivätkä ne ole minkään viraston ruokavaliomalli.</p>
+<p>Generaattori arpoo kymmeniä ruokalistoja ja valitsee budjettiin mahtuvista sen, jossa perheen vitamiinit ja kivennäisaineet täyttyvät parhaiten, ja korjaa sen jälkeen vajaita vaihtamalla aamu-, väli- ja iltapaloja. Samalla se valvoo A-vitamiinin, kuparin, sinkin ja seleenin turvallisia ylärajoja.</p>
+    <p><b>D-vitamiini:</b> Ruokavirasto suosittelee D-vitamiinilisää ympäri vuoden alle 18-vuotiaille ja yli 75-vuotiaille sekä raskaana oleville ja imettäville. Muille riittää sen mukaan, että syö säännöllisesti kalaa ja käyttää D-vitaminoitua maitoa tai piimää.</p>
+<p>Koska ruoasta D-vitamiinia saa merkittävästi vain kalasta, maidosta ja kananmunasta, sovelluksen laskelmaan sisältyy kaikille päivittäinen D-vitamiinilisä: 1–17-vuotiaille 7,5 µg, aikuisille 10 µg ja 75 vuotta täyttäneille 20 µg.</p>
+  </div>
+  <div class="card">
+    <h3>Ruokavalion periaatteet</h3>
+    <p>Tavoite on ruokavalio, joka tukee terveyttä ja toimintakykyä pitkälle ikään. Mikään ruokavalio ei yksin takaa pitkää ikää, koska myös perimä, liikunta, uni ja tupakattomuus vaikuttavat, mutta ruoka on yksi tärkeimmistä asioista, joihin voi itse vaikuttaa.</p>
+<p>Valinnat perustuvat siihen, mitä ruoista ja niiden haitta-aineista tiedetään tutkimuksissa, eivät minkään maan ruokapyramidiin. Ihminen on sekasyöjä, joten ruokavaliossa on lihaa, kalaa, kananmunia, maitotuotteita, kasviksia, marjoja ja viljaa.</p>
+    <p>Perusajatus on, että ruoka tehdään puhtaista raaka-aineista. Kun ateria kootaan lihasta, kalasta, kasviksista, viljasta ja maidosta, lisäaineita, sokeria ja aromeja ei tarvita, ja jokaisen raaka-aineen ravintoarvo tunnetaan. Alla olevat periaatteet kertovat, mitä listalta on jätetty pois ja miksi.</p>
+    <ul>
+      <li><b>Ei nitriittiä eikä leikkeleitä:</b> nitriitillä säilötyt ja savustetut lihajalosteet on luokiteltu ihmiselle syöpää aiheuttaviksi (Kansainvälisen syöväntutkimuslaitoksen IARC:n ryhmä 1, johon kuuluvat aineet, joiden syöpävaarallisuudesta on vahva näyttö). Muu liha on aina käsittelemätöntä. Ainoa poikkeus on lisäaineeton makkara, jossa on vain lihaa, vettä, suolaa ja mausteita. Sitä on listalla enintään kerran viikossa, koska suolattuna lihana se lasketaan edelleen lihajalosteeksi. <span class="muted"><a href="https://www.iarc.who.int/wp-content/uploads/2018/11/Monographs-QA_Vol114.pdf" target="_blank" rel="noopener">IARC</a></span></li>
+      <li><b>Lempeä kypsennys:</b> kun lihaa tai kalaa paistetaan kovalla kuumuudella tai grillataan liekissä, syntyy heterosyklisiä amiineja ja PAH-yhdisteitä (polysyklisiä aromaattisia hiilivetyjä), joista osa on syöpää aiheuttavia. Resepteissä haudutetaan, keitetään, kypsennetään uunissa ja paistetaan keskilämmöllä. Grillireseptit kypsennetään uunissa tai foliossa.</li>
+      <li><b>Ei siemenöljyjä eikä margariinia:</b> rasvana käytetään oliiviöljyä, ja voita on vain munavoissa. Pähkinöinä ovat saksanpähkinät ja mantelit, maapähkinät eivät, koska maapähkinät ovat yleisin hometoksiini aflatoksiinin lähde.</li>
+      <li><b>Ei näkkileipää eikä tummaksi paistettua perunaa:</b> akryyliamidia muodostuu, kun tärkkelyspitoista ruokaa kuumennetaan yli 120 asteessa. Eniten sitä on näkkileivässä, keksissä, perunalastuissa ja ranskanperunoissa. Keittäminen ei tuota akryyliamidia. <span class="muted"><a href="https://ruokavirasto.fi/en/foodstuffs/food-sector/contaminants-and-residues/contaminants/acrylamide" target="_blank" rel="noopener">Ruokavirasto: akryyliamidi</a></span></li>
+      <li><b>Riisi oikein:</b> riisi kerää luontaista arseenia. Huuhtelu ja keittäminen runsaassa vedessä, josta ylimääräinen kaadetaan pois, vähentää sitä, ja riisiä on listalla enintään kolmesti viikossa. <span class="muted"><a href="https://ruokavirasto.fi/en/foodstuffs/instructions-for-consumers/safe-use-of-foodstuffs/contaminants/consumer-possibilities-to-reduce-arsenic-intake" target="_blank" rel="noopener">Ruokavirasto: arseeni</a></span></li>
+      <li><b>Ei E-koodeja:</b> ostoslistassa kerrotaan, mihin kannattaa kiinnittää huomiota. Esimerkiksi monissa juustoissa on säilöntäaineena nitraattia (E251/E252), joten valitse ilman sitä oleva juusto, ja säilykkeet kannattaa ostaa lasi- tai kartonkipakkauksessa.</li>
+      <li><b>Tonnikala ja savukala</b> korkeintaan kerran viikossa (elohopea, PAH-yhdisteet ja suola). Pienet kalat, kuten silakka, muikku ja kasvatettu lohi, ovat parempi pohja.</li>
+      <li><b>Ei lisättyä sokeria</b> eikä ultraprosessoituja tuotteita.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Edullinen vai laadukas</h3>
+    <p><b>Edullinen</b> taso hakee ravinteet halvimmista puhtaista raaka-aineista: silakka, muikku, kananmunat, peruna, juurekset, kaali, kaura, pakastemarjat ja jauheliha. Kaikki ravintoaineet täyttyvät myös näin, koska monet edullisimmista raaka-aineista ovat myös ravinnetiheimpiä: silakassa on D-vitamiinia ja omega-3-rasvoja, kananmunassa koliinia ja B12-vitamiinia ja kaalissa C- ja K-vitamiinia.</p>
+<p>Edullisen tason viikkobudjetti lasketaan perheestä: aikuiselle 7,50 €, 10–17-vuotiaalle 7,00 € ja alle 10-vuotiaalle 5,50 € päivässä.</p>
+    <p><b>Laadukas</b> taso painottaa rasvaista kalaa, riistaa, poroa, lammasta, marjoja, pähkinöitä ja oliiviöljyä, ja sen budjetti on 60 % suurempi. Lisäksi ostoslistassa ehdotetaan luomu-, laidun- ja kotimaisia vaihtoehtoja, ja hinnat lasketaan niiden mukaan. Ravitsemuksellinen laatu lasketaan molemmilla tasoilla samoin, eikä hinta vaikuta pisteisiin.</p>
+  </div>
+</section>
+
+<section id="v-juomat" class="info">
+  <h2>Juomat: vesi, kahvi ja energiajuomat</h2>
+  <p class="oma-sivu noprint"><a href="juomat.html">Avaa omana sivuna →</a></p>
+  <div class="rel noprint"><a href="#vitamiinit" data-go="vitamiinit">Ravintoaineet</a><a href="#artikkelit" data-go="artikkelit">Artikkelit</a></div>
+
+  <div class="card">
+    <h3>Vesijohtovesi vai pullovesi?</h3>
+    <p><b>Suositus: juo kylmää vesijohtovettä.</b> Suomalainen hanavesi on maailman parhaimmistoa. Laissa juomavedestä käytetään nimitystä <b>talousvesi</b>, ja sillä tarkoitetaan kaikkea vettä, jota käytetään juomiseen, ruoanlaittoon ja henkilökohtaiseen hygieniaan.</p>
+<p>Talousvedelle on asetettu sosiaali- ja terveysministeriön asetuksessa terveysperusteiset laatuvaatimukset eli raja-arvot, joita vedessä olevien mikrobien ja kemiallisten aineiden pitoisuudet eivät saa ylittää. Raja-arvot perustuvat EU:n juomavesidirektiiviin, ja ne on asetettu niin, että vettä voi juoda koko elämän ajan ilman terveyshaittaa.</p>
+    <p>THL:n mukaan reilusti yli 99 % kuntien talousvesinäytteistä täyttää nämä terveysperusteiset vaatimukset. Poikkeamat ovat lähinnä yksittäisiä näytteitä, esimerkiksi kuparin ylityksiä. Kupari ei yleensä ole peräisin vesilaitokselta vaan kiinteistön omista kupariputkista: kun vesi seisoo putkessa pitkään, siihen liukenee metallia.</p>
+<p>Siksi sama vesi voi olla laitokselta lähtiessään moitteetonta ja hanasta tullessaan heikompaa, ja siksi alla olevat käytännön ohjeet koskevat juuri kiinteistön putkistoa.</p>
+  </div>
+
+  <div class="card">
+    <h3>Miten hanaveden puhtautta valvotaan?</h3>
+    <p>Laki edellyttää, ettei talousvedessä ole pieneliöitä, loisia tai aineita terveydelle haitallisina määrinä. Suurin osa suomalaisesta hanavedestä on pohjavettä, joka on suodattunut maakerrosten läpi ja on jo valmiiksi hyvälaatuista. Pintavedestä eli järvi- ja jokivedestä tehtävä vesi käsitellään vesilaitoksella useassa vaiheessa ja desinfioidaan ennen verkostoon pumppaamista.</p>
+    <p>Vesilaitokset tutkivat vettä jatkuvasti. Mikrobiologisessa valvonnassa etsitään erityisesti E. coli -bakteeria ja enterokokkeja. Ne ovat niin sanottuja indikaattoribakteereja: ne elävät suolistossa, joten jos niitä löytyy vedestä, veteen on päässyt ulosteperäistä likaa ja mukana voi olla myös taudinaiheuttajia. Oman vesilaitoksesi tutkimustulokset näet Vesi.fi-palvelusta.</p>
+    <p>Jos vesi saastuu, esimerkiksi putkirikon tai tulvan jälkeen, kunta antaa <b>keittokehotuksen</b>. Silloin vesi kiehautetaan ennen juomista, ruoanlaittoa ja hampaiden pesua. Kiehauttaminen tappaa bakteerit, virukset ja alkueläimet, mutta se ei poista vedestä kemikaaleja tai metalleja.</p>
+<p>Siksi kemiallisen saastumisen yhteydessä kunta voi antaa käyttökiellon, jolloin keittäminen ei riitä. Kun keittokehotusta ei ole voimassa, hanavettä ei tarvitse keittää.</p>
+  </div>
+
+  <div class="card">
+    <h3>Onko juomavedessä lääkejäämiä?</h3>
+    <p>Lääkeaineita päätyy vesistöihin jätevesien kautta, koska elimistö erittää osan nautituista lääkkeistä virtsaan ja jätevedenpuhdistamot eivät poista niitä kokonaan. Ne ovat ennen kaikkea ympäristöongelma: kalat ja muut vesieliöt altistuvat niille koko elämänsä ajan.</p>
+    <p>Juomavedessä määrät ovat nanogrammojen luokkaa, jos niitä havaitaan lainkaan. Nanogramma on gramman miljardisosa. Lääkkeen tavallinen kerta-annos mitataan milligrammoissa, eli se on noin miljoona kertaa suurempi kuin nanogramma. Tamperelaisessa tutkimuksessa pintavesilaitoksen talousvedestä ei löytynyt yhtäkään analysoitua lääkeainetta yli määritysrajan.</p>
+<p>Määritysraja on pienin pitoisuus, jonka analyysimenetelmä pystyy luotettavasti mittaamaan, joten tulos tarkoittaa, että mahdolliset jäämät olivat mittaustarkkuuden alapuolella.</p>
+  </div>
+
+  <div class="card">
+    <h3>Miksi pullovesi ei ole puhtaampaa?</h3>
+    <p>Pulloveden mielikuva puhtaudesta ei pidä paikkaansa. Columbia-yliopiston vuonna 2024 julkaistussa tutkimuksessa pullovedestä löytyi keskimäärin noin 240 000 muovihiukkasta litrassa. Aiemmat tutkimukset olivat laskeneet vain mikromuovia, eli alle viiden millimetrin mutta silmin tai tavallisella mikroskoopilla nähtäviä hiukkasia.</p>
+<p>Uusi mittausmenetelmä pystyi tunnistamaan myös nanomuovia, eli alle mikrometrin (millimetrin tuhannesosan) kokoisia hiukkasia, ja suurin osa löydetyistä hiukkasista oli juuri nanomuovia.</p>
+    <p>Hiukkaset tulivat pääosin pullosta ja vedenvalmistuksen suodatuksesta. Nanomuovin terveysvaikutuksista ei vielä ole varmaa tietoa, mutta hiukkaset ovat niin pieniä, että ne voivat periaatteessa kulkeutua suolistosta verenkiertoon ja kudoksiin. Kun samaan aikaan hanavesi on tarkasti valvottua ja pullovesi satoja kertoja kalliimpaa, pullovedelle ei jää terveydellistä perustetta.</p>
+    <p>Seuraavat käytännöt pitävät hanaveden laadun hyvänä myös kiinteistön omassa putkistossa, jossa laitoksen valvonta ei enää ulotu:</p>
+    <ul>
+      <li>Juo ja kokkaa <b>kylmästä hanasta</b>. Lämmin käyttövesi ei sovi juotavaksi eikä ruoanlaittoon, koska lämmin vesi liuottaa putkistosta enemmän metalleja ja seisoo lämminvesivaraajassa ja kiertojohdoissa.</li>
+      <li><b>Laske vettä hetki</b>, jos hana on ollut pitkään käyttämättä (esim. matkan jälkeen), kunnes vesi on viileää. Veden laatu voi heiketä sen seisoessa putkistossa, ja viileys kertoo, että hanasta tulee jo verkostosta tullutta raikasta vettä.</li>
+      <li>Pidä <b>hanan poresuutin</b> puhtaana. Suuttimen verkkoon kertyy hiekkaa ja saostumia, joiden pinnalla bakteerit voivat kasvaa.</li>
+      <li>Kanna vesi mukaan <b>lasi- tai teräspullossa</b> muovipullon sijaan.</li>
+      <li><b>Keittokehotus</b>: noudata kunnan ohjetta. Vesi kiehautetaan ennen juomista, ruoanlaittoa ja hampaiden pesua.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Oma kaivo: mitä vedestä pitää tutkia?</h3>
+    <p>Yksityiskaivon vettä ei valvo kukaan muu kuin omistaja itse, joten sen laatu on tutkittava säännöllisesti laboratoriossa.</p>
+<p>Kaivotyypillä on suuri merkitys. <b>Rengaskaivo</b> kaivetaan maaperään, ja se on yleensä matala, joten siihen pääsee helpommin pintavesiä, mikrobeja ja esimerkiksi lannoitteista peräisin olevaa nitraattia. <b>Porakaivo</b> porataan kallioon, ja sen vesi on viipynyt pitkään kallioperässä. Siksi porakaivoissa esiintyy maa- ja kallioperästä liukenevia aineita useammin kuin rengaskaivoissa.</p>
+    <p>Porakaivojen tärkeimmät ongelma-aineet ovat <b>radon</b>, <b>uraani</b>, <b>arseeni</b> ja <b>fluoridi</b>. Radon on radioaktiivinen kaasu, joka syntyy uraanin hajotessa kallioperässä. Vedestä se vapautuu sisäilmaan esimerkiksi suihkussa, ja juotuna se altistaa ruoansulatuskanavaa säteilylle. Uraani on haitallinen lähinnä kemiallisesti, koska se kuormittaa munuaisia. Arseeni lisää pitkäaikaisessa altistuksessa syöpäriskiä.</p>
+<p>Fluoridi suojaa pieninä määrinä hampaita, mutta liiallinen saanti aiheuttaa hammaskiilteeseen pysyviä läikkiä (fluoroosi). Mikään näistä aineista ei näy eikä maistu, joten ainoa tapa tietää niiden pitoisuus on vesianalyysi. <span class="muted"><a href="https://www.vantaa.fi/sites/default/files/document/Luhtaanmaki-projektiyhteenveto-2022.pdf" target="_blank" rel="noopener">Vantaan kaivovesitutkimus</a> · <a href="https://core.ac.uk/download/33458574.pdf" target="_blank" rel="noopener">STUK: porakaivoveden radon- ja uraanikartasto</a></span></p>
+  </div>
+
+  <div class="card">
+    <h3>Kofeiini: paljonko on turvallista?</h3>
+    <p>Kofeiinin turvalliset määrät perustuvat Euroopan elintarviketurvallisuusviranomaisen (EFSA) vuonna 2015 julkaisemaan arvioon, jota myös Ruokavirasto noudattaa. EFSA kävi läpi kofeiinin vaikutuksia sydämeen, verenpaineeseen, uneen, ahdistuneisuuteen ja raskauteen ja määritti saannin, jolla terveysriskiä ei havaittu.</p>
+<p>Rajat koskevat kaikkea kofeiinia yhteensä, eli kahvia, teetä, kolajuomia, energiajuomia, suklaata ja kofeiinia sisältäviä ravintolisiä.</p>
+    <p>Terveelle aikuiselle enintään <b>400 mg päivässä</b> ei EFSA:n mukaan aiheuta turvallisuushuolta. Kerta-annokseksi riittää enintään <b>200 mg</b>, joka on 70-kiloiselle aikuiselle noin 3 mg painokiloa kohden. Kerta-annoksen raja on erikseen, koska suuri annos kerralla nostaa sykettä ja verenpainetta ja voi aiheuttaa vapinaa ja levottomuutta, vaikka päivän kokonaismäärä pysyisi rajan alla.</p>
+    <p><b>Raskaana oleville ja imettäville</b> raja on enintään <b>200 mg päivässä</b>. Kofeiini kulkeutuu istukan läpi sikiöön, jonka maksa ei vielä pysty hajottamaan sitä, ja raskauden aikana myös äidin elimistö poistaa kofeiinia tavallista hitaammin. <b>Lapsille ja nuorille</b> raja on noin <b>3 mg painokiloa kohden päivässä</b>, koska pienessä kehossa sama määrä kofeiinia on painoon suhteutettuna suurempi annos. 30-kiloiselle lapselle raja on 90 mg, eli jo yksi iso energiajuomatölkki ylittää sen.</p>
+  </div>
+
+  <div class="card">
+    <h3>Miten kofeiini vaikuttaa uneen?</h3>
+    <p>Kofeiini vaikuttaa aivoissa adenosiinin kautta. Adenosiini on aine, jota kertyy aivoihin valveillaoloaikana ja joka lisää väsymyksen tunnetta ja unen tarvetta. Kofeiini tarttuu samoihin reseptoreihin kuin adenosiini ja estää sen vaikutuksen. Väsymys ei siis katoa, se vain peittyy niin kauan kuin kofeiinia on elimistössä.</p>
+    <p>EFSA:n mukaan jo <b>100 mg</b> lähellä nukkumaanmenoa voi pidentää nukahtamiseen kuluvaa aikaa ja lyhentää unta. Ratkaisevaa on kofeiinin <b>puoliintumisaika</b> eli aika, jossa elimistö on poistanut puolet nautitusta määrästä. Aikuisella se on keskimäärin noin 4 tuntia, mutta vaihteluväli on 2–8 tuntia.</p>
+<p>Esimerkiksi kello 14 juodusta 200 mg:sta on keskimääräisellä puoliintumisajalla kello 18 jäljellä noin 100 mg ja kello 22 noin 50 mg. Hitaasti kofeiinia poistavalla ihmisellä yöhön jää selvästi enemmän.</p>
+    <p>Puoliintumisaikaan vaikuttavat maksan entsyymien perinnöllinen toiminta ja elintavat. Raskaus ja ehkäisypillerit hidastavat kofeiinin poistumista, ja tupakointi nopeuttaa sitä. Koska omaa puoliintumisaikaa ei tiedä, turvallinen <b>nyrkkisääntö on: ei kofeiinia 6–8 tuntiin ennen nukkumaanmenoa.</b> Alla olevalla laskurilla voit arvioida päivän kofeiinimäärän ja sen, paljonko kofeiinia on elimistössä vielä nukkumaan mennessä.</p>
+    <p class="muted" id="artUni"></p>
+  </div>
+
+  <div class="card tyokalu" id="kofeiinilaskuri">
+    <h3>Kofeiinilaskuri</h3>
+    <div class="row">
+      <div><label>Kuka</label><select id="kfWho"><option value="a">Aikuinen</option><option value="r">Raskaana tai imettää</option><option value="l">Alle 18-vuotias</option></select></div>
+      <div id="kfPainoBox" hidden><label>Paino (kg)</label><input type="number" id="kfPaino" min="10" max="120" step="1" value="40"></div>
+      <div><label>Kahvia, kuppia tai mukia päivässä</label><input type="number" id="kfKahvi" min="0" step="1" value="3"></div>
+      <div><label>Kupin koko (suodatinkahvi)</label><select id="kfKuppi"><option value="1.25">1,25 dl: pieni kahvikuppi</option><option value="1.5">1,5 dl: kahvikuppi</option><option value="2" selected>2 dl: tavallinen muki</option><option value="3">3 dl: iso muki</option><option value="4">4 dl: termosmuki tai iso take away</option></select></div>
+      <div><label>Energiajuomat (0,5 l tölkki)</label><input type="number" id="kfEnergia" min="0" step="1" value="0"></div>
+      <div><label>Teekupit (2 dl)</label><input type="number" id="kfTee" min="0" step="1" value="0"></div>
+      <div><label>Kolajuoma (0,5 l)</label><input type="number" id="kfKola" min="0" step="1" value="0"></div>
+      <div><label>Nukkumaanmeno</label><input type="time" id="kfBed" value="22:30"></div>
+    </div>
+    <div id="kfOut" style="margin-top:12px"></div>
+    <p class="muted">Kofeiinimäärät ovat tyypillisiä arvioita, ja todellinen määrä vaihtelee tuotteen ja vahvuuden mukaan. Tarkista energiajuoman tölkistä mg/100 ml.</p>
+  </div>
+
+  <div class="card">
+    <h3>Energiajuomat: miksi ne eivät kuulu tähän ruokavalioon</h3>
+    <p>Energiajuomalla tarkoitetaan virvoitusjuomaa, jonka pääasiallinen vaikuttava aine on lisätty kofeiini. Lisäksi niissä on yleensä sokeria tai makeutusaineita, tauriinia, B-vitamiineja sekä väri-, aromi- ja säilöntäaineita. Tämän ruokavalion periaatteena on syödä ja juoda puhtaita raaka-aineita ilman lisättyä sokeria ja E-koodeja, ja energiajuoma on lähes kaikilta osin näiden periaatteiden vastakohta.</p>
+    <p>Tyypillisessä energiajuomassa on noin 32 mg kofeiinia 100 ml:ssa eli noin 160 mg puolen litran tölkissä. Se on enemmän kuin tavallisessa kahvimukillisessa ja lähellä aikuisen 200 mg:n kerta-annosrajaa. Kofeiinia voi tulla lisää <b>guaranasta</b>.</p>
+<p>Guarana on amazonialaisen köynnöskasvin siemenistä tehty uute, ja sen piristävä vaikutus perustuu kofeiiniin, vaikka se ilmoitetaan ainesosaluettelossa eri nimellä. Jos tölkissä on sekä kofeiinia että guaranaa, kokonaismäärä voi olla suurempi kuin pelkästä kofeiinimerkinnästä päättelisi. <span class="muted"><a href="https://www.efsa.europa.eu/en/efsajournal/pub/4102" target="_blank" rel="noopener">EFSA 2015</a></span></p>
+  </div>
+
+  <div class="card">
+    <h3>Mistä energiajuomien kofeiini tulee?</h3>
+    <p>Virvoitus- ja energiajuomien kofeiini on yleensä synteettistä eli kemiallisesti valmistettua, eikä sitä ole uutettu kahvipavuista. Synteettinen kofeiini valmistetaan teollisesti pääasiassa <b>ureasta ja syaanietikkahaposta</b>.</p>
+<p>Menetelmä tunnetaan Traube-synteesinä saksalaisen kemistin Wilhelm Trauben mukaan, ja sen lähtöaineena käytetään ureasta johdettua dimetyyliureaa. Siitä rakennetaan vaiheittain puriinirengas, joka on kofeiinimolekyylin perusrunko.</p>
+    <p>Urea ei kuitenkaan ole peräisin virtsasta, vaikka nimi viittaa siihen. Teollinen urea valmistetaan <b>ammoniakista ja hiilidioksidista</b>, ja ammoniakki tehdään Haberin–Boschin menetelmällä maakaasusta ja ilman typestä. Valmis kofeiinimolekyyli on sama kuin kahvissa, mutta tuotteesta ei näe, mistä ja miten sen kofeiini on tehty.</p>
+<p>Kahvissa ja teessä kofeiini on luonnostaan, ja niistä kofeiinia saa yhdessä kasvin muiden yhdisteiden kanssa ilman teollista valmistusketjua. <span class="muted"><a href="https://ajpr.umsha.ac.ir/PDF/ajpr-4-22.pdf" target="_blank" rel="noopener">Kofeiinin synteesi dimetyyliureasta ja syaanietikkahaposta</a> · <a href="https://reports.valuates.com/market-reports/QYRE-Auto-5U13692/global-synthetic-caffeine" target="_blank" rel="noopener">synteettisen kofeiinin raaka-aineet</a> · <a href="https://www.scitepress.org/publishedPapers/2022/120321/pdf/index.html" target="_blank" rel="noopener">teollisen urean valmistus</a></span></p>
+  </div>
+
+  <div class="card">
+    <h3>Mitä pakkausmerkintä kertoo?</h3>
+    <p>EU:n elintarviketietoasetus vaatii juomiin, joissa on yli 150 mg kofeiinia litrassa, merkinnän <i>"Korkea kofeiinipitoisuus. Ei suositella lapsille eikä raskaana oleville tai imettäville naisille"</i>. Samassa yhteydessä pakkaukseen on merkittävä kofeiinipitoisuus milligrammoina sadassa millilitrassa.</p>
+<p>Merkintä ei koske kahvi- ja teejuomia, joiden nimessä kahvi tai tee mainitaan, koska kuluttajan oletetaan tietävän niiden sisältävän kofeiinia.</p>
+    <p>Pitoisuusmerkinnästä on hyötyä, kun haluaa laskea oman saantinsa: kerro mg/100 ml -luku tölkin koolla desilitroina, niin saat tölkin kofeiinimäärän milligrammoina. Esimerkiksi 32 mg/100 ml ja 5 dl:n tölkki tekevät 160 mg. <span class="muted"><a href="https://www.ruokavirasto.fi/en/foodstuffs/instructions-for-consumers/safe-use-of-foodstuffs/energy-drinks/warning-and-instructions-for-use-in-labelling-of-foods-containing-caffeine/" target="_blank" rel="noopener">Ruokavirasto</a></span></p>
+  </div>
+
+  <div class="card">
+    <h3>Miksi energiajuomat ovat lapsille ja nuorille erityisen haitallisia?</h3>
+    <p>Lapsen ja nuoren kofeiiniraja lasketaan painon mukaan, joten sama tölkki on pienelle ihmiselle suhteessa paljon suurempi annos. 160 mg:n tölkki on 30-kiloiselle lapselle yli 5 mg painokiloa kohden eli selvästi yli suositellun rajan. Koska energiajuomia juodaan usein useampi tölkki päivässä ja iltaisin, ne vaikuttavat myös kasvuikäisen uneen, jota tarvitaan palautumiseen ja keskittymiseen koulussa.</p>
+    <p>THL on suositellut myynnin rajoittamista alle 15-vuotiaille ja haluaisi lakiin myyntikiellon alle 18-vuotiaille, koska iso osa energiajuomia käyttävistä nuorista kokee käytön liialliseksi tai kokee riippuvuutta. Eduskunnassa on käsitelty myös 16 vuoden ikärajaa. Nuorten raportoimia oireita ovat päänsärky, vatsa- ja selkäkivut, ärtyneisyys, hermostuneisuus ja nukahtamisvaikeudet. <span class="muted"><a href="https://yle.fi/a/74-20229507" target="_blank" rel="noopener">Yle / THL</a> · <a href="https://www.riksdagen.fi/pdf/PR+44/2025+19+rd?lang=sv" target="_blank" rel="noopener">eduskunnan keskustelu 2025</a></span></p>
+  </div>
+
+  <div class="card">
+    <h3>Vaikutukset sydämeen</h3>
+    <p>Kofeiini nostaa hetkellisesti sykettä ja verenpainetta. Pienet määrät eivät terveelle ihmiselle ole ongelma, mutta energiajuomien runsas käyttö, yli puoli litraa kerralla, on yhdistetty sydämentykytyksiin ja rytmihäiriöihin. Riski kasvaa, jos energiajuomaa juodaan alkoholin kanssa tai rasituksessa, ja erityisesti silloin, jos ihmisellä on entuudestaan sydänsairaus, josta hän ei välttämättä tiedä. <span class="muted"><a href="https://www.mcgill.ca/oss/node/7174" target="_blank" rel="noopener">McGill-yliopisto</a></span></p>
+  </div>
+
+  <div class="card">
+    <h3>Sokeri, makeutusaineet ja lisäaineet</h3>
+    <p>Tavallisessa energiajuomassa on noin 11 g sokeria 100 ml:ssa eli noin 55 g puolen litran tölkissä (<a href="https://redbull.com/sg-en/energydrink/is-taurine-made-from-bulls-testicles" target="_blank" rel="noopener">valmistajan ravintoarvot</a>). Maailman terveysjärjestö WHO suosittelee, että lisätyn sokerin osuus olisi alle 10 % päivän energiasta. 2 000 kilokalorin päivässä se tarkoittaa enintään 50 grammaa, joten yksi tölkki ylittää koko päivän enimmäismäärän.</p>
+<p>Juotu sokeri imeytyy nopeasti, eikä se korvaa syötyä ruokaa samalla tavalla kuin kiinteä ateria, joten se lisää helposti päivän kokonaisenergiaa.</p>
+    <p>Sokerittomissa versioissa sokeri on korvattu makeutusaineilla, esimerkiksi asesulfaami K:lla (E950) ja sukraloosilla (E955). Lisäksi energiajuomissa on väri-, happamuudensäätö- ja säilöntäaineita, kuten sitruunahappoa (E330) ja natriumbentsoaattia (E211). Sokeriton energiajuoma ei siis sovi tähän ruokavalioon sen paremmin kuin sokeroitu.</p>
+  </div>
+
+  <div class="card">
+    <h3>Tauriini ja härän kivekset – myytti</h3>
+    <p>Tauriini on aminohapon kaltainen rikkiä sisältävä yhdiste, jota on luonnostaan lihassa, kalassa ja äyriäisissä ja jota elimistö valmistaa myös itse. Sen nimi tulee latinan härkää tarkoittavasta sanasta, koska se eristettiin ensimmäisenä härän sapesta. Tästä on syntynyt sitkeä huhu, että energiajuomien tauriini olisi peräisin härän kiveksistä tai siemennesteestä.</p>
+    <p>Energiajuomien tauriini valmistetaan synteettisesti, eikä se ole peräisin härästä tai muista eläimistä. Energiajuomien ongelma on kofeiini, sokeri ja lisäaineet, ei tauriinin alkuperä. <span class="muted"><a href="https://www.redbull.com/na-en/energydrink/questions/is-taurine-made-from-bulls-testicles" target="_blank" rel="noopener">valmistaja</a> · <a href="https://www.snopes.com/fact-check/red-bull-semen" target="_blank" rel="noopener">Snopes</a></span></p>
+  </div>
+
+  <div class="card">
+    <h3>Mitä energiajuoman tilalle?</h3>
+    <p><b>Korvaa energiajuoma:</b> kylmä vesi, kivennäisvesi sitruunalla, vihreä tee aamupäivällä tai pieni kahvi ennen klo 14. Vihreässä teessä on kofeiinia selvästi vähemmän kuin energiajuomassa, ja aikainen kellonaika jättää elimistölle aikaa poistaa kofeiini ennen yötä.</p>
+    <p>Väsymys, jota energiajuomalla yritetään paikata, johtuu useimmiten liian lyhyestä unesta, epäsäännöllisestä syömisestä tai liian vähäisestä proteiinin saannista. Kofeiini ei korjaa näistä mitään, se vain siirtää väsymyksen tuntumista myöhemmäksi ja heikentää seuraavan yön unta. Energian väsymykseen tuovat paremmin uni, säännöllinen ateriarytmi ja riittävä proteiini.</p>
+  </div>
+
+  <div class="card">
+    <h3>Kahvi: hyvä renki, huono isäntä</h3>
+    <p>Suomen ravitsemussuositukset (2024) on laatinut Valtion ravitsemusneuvottelukunta, ja ne perustuvat yhteispohjoismaisiin ravitsemussuosituksiin. Niiden mukaan kohtuullinen määrä suodatettua kahvia on 1,25–5 dl päivässä, ja kofeiinia saa kaikista lähteistä yhteensä enintään 400 mg päivässä.</p>
+<p>Kohtuullinen kahvinjuonti ei näytön perusteella ole terveydelle haitallista, ja raja asetetaan kofeiinin, ei kahvin muiden ainesosien vuoksi.</p>
+    <p>Ruokaviraston mukaan yksi 1,25 dl:n kuppi suodatinkahvia sisältää 60–135 mg kofeiinia. Vaihteluväli on laaja, koska kofeiinin määrään vaikuttavat kahvilaji, paahto ja annostelu: robusta-kahvissa on kofeiinia selvästi enemmän kuin arabicassa, ja vahvaksi keitetyssä kahvissa enemmän kuin laihassa.</p>
+<p>Tavallinen kotimuki on kuitenkin noin 2 dl, eli siinä on noin 150 mg, ja kolme mukia päivässä riittää jo lähelle 400 mg:n rajaa. Kahvin määrää kannattaa siis arvioida mukien eikä kuppien mukaan. <span class="muted"><a href="https://yle.fi/a/74-20127978" target="_blank" rel="noopener">Yle: uudet kahvisuositukset</a></span></p>
+  </div>
+
+  <div class="card">
+    <h3>Miksi suodatinkahvi on paras valinta?</h3>
+    <p>Kahvin öljyissä on kafestolia, joka on diterpeeneihin kuuluva yhdiste. Kafestoli nostaa veren LDL-kolesterolia eli niin sanottua huonoa kolesterolia, joka kertyy valtimoiden seinämiin ja lisää sydän- ja verisuonitautien riskiä. Kafestoli on rasvaliukoinen, joten sen määrä juomassa riippuu siitä, pääseekö kahvin öljy suodattimen läpi.</p>
+    <p>Paperisuodatin pidättää suurimman osan kafestolista, minkä vuoksi suodatinkahvi on kolesterolin kannalta paras valinta. Pannukahvi, pressokahvi ja metallisuodattimilla toimivat kahviautomaatit päästävät sitä juomaan. Pannukahvi nostaa veren LDL-kolesterolia eniten, koska porot kiehuvat suoraan vedessä eikä mikään suodatin erota öljyä.</p>
+<p>Ruotsalaisessa tutkimuksessa vuonna 2025 havaittiin, että myös työpaikkojen kahviautomaattien kahvissa voi olla runsaasti kafestolia. <span class="muted"><a href="https://www.mtvuutiset.fi/makuja/artikkeli/huomattava-vaikutus-terveyteen-tasta-kahvinjuontitavasta-kannattaa-luopua/5506932" target="_blank" rel="noopener">MTV: pannukahvi ja kafestoli</a> · <a href="https://www.yahoo.com/news/coffee-machines-could-raise-cholesterol-235624726.html" target="_blank" rel="noopener">ruotsalainen tutkimus kahviautomaateista (2025)</a></span></p>
+  </div>
+
+  <div class="card">
+    <h3>Kahvi, uni ja lisukkeet</h3>
+    <p>Iltapäivän kahvi syö unta, vaikka nukahtaisit normaalisti. Kofeiini voi vähentää syvän unen määrää. Syvä uni on se univaihe, jonka aikana elimistö palautuu fyysisesti ja muisti käsittelee päivän tapahtumia, joten sen väheneminen näkyy seuraavana päivänä väsymyksenä, vaikka yöunen pituus olisi riittävä. Juo viimeinen kuppi aikaisin iltapäivällä.</p>
+    <p>Jätä <b>sokeri ja kermavaahdot</b> pois, koska ne tuovat kahviin lisättyä sokeria ja ylimääräistä energiaa. Valmiissa kahvijuomissa, kuten lattetölkeissä, on usein sokeria ja lisäaineita, joita tämä ruokavalio välttää. Lapsille ja raskaana oleville noudatetaan yllä kerrottuja kofeiinirajoja.</p>
+  </div>
+  <div class="card"><h3>Lähteet</h3><ul class="muted">
+<li><a href="https://www.mtvuutiset.fi/artikkeli/thl-suomalainen-talousvesi-tayttaa-terveysvaatimukset-lahes-sataprosenttisesti/8592428" target="_blank" rel="noopener">THL: talousvesi täyttää terveysvaatimukset lähes sataprosenttisesti</a></li>
+<li><a href="https://hameenlinna.fi/asuminen-ja-ymparisto/asuminen/vesihuolto/juomavesi" target="_blank" rel="noopener">Hyvän juomaveden vaatimukset ja kiinteistön vesilaitteet</a></li>
+<li><a href="https://trepo.tuni.fi/bitstream/handle/123456789/24917/Kavander.pdf" target="_blank" rel="noopener">Lääkeaineet pintavesilaitoksen talousvedessä (Tampereen yliopisto)</a></li>
+<li><a href="https://lamont.columbia.edu/news/bottled-water-can-contain-hundreds-thousands-previously-uncounted-tiny-plastic-bits-study" target="_blank" rel="noopener">Columbia-yliopisto 2024: nanomuovi pullovedessä</a></li>
+<li><a href="https://www.ruokavirasto.fi/en/foodstuffs/instructions-for-consumers/safe-use-of-foodstuffs/energy-drinks/are-energy-drinks-safe/" target="_blank" rel="noopener">Ruokavirasto: kofeiinin turvalliset määrät (EFSA)</a></li>
+<li><a href="https://www.efsa.europa.eu/sites/default/files/corporate_publications/files/efsaexplainscaffeine150527.pdf" target="_blank" rel="noopener">EFSA: kofeiinin puoliintumisaika ja vaikutukset</a></li>
+<li><a href="https://www.efsa.europa.eu/en/efsajournal/pub/4102" target="_blank" rel="noopener">EFSA 2015: kofeiinin turvallisuus, energiajuomien pitoisuudet</a></li>
+<li><a href="https://www.ruokavirasto.fi/en/foodstuffs/instructions-for-consumers/safe-use-of-foodstuffs/energy-drinks/warning-and-instructions-for-use-in-labelling-of-foods-containing-caffeine/" target="_blank" rel="noopener">Ruokavirasto: kofeiinipitoisten juomien pakkausmerkinnät</a></li>
+<li><a href="https://yle.fi/a/74-20229507" target="_blank" rel="noopener">Yle: THL haluaa kieltää energiajuomat alle 18-vuotiailta</a></li>
+<li><a href="https://www.mcgill.ca/oss/node/7174" target="_blank" rel="noopener">McGill: energiajuomat ja rytmihäiriöt</a> · <a href="https://www.redbull.com/na-en/energydrink/questions/is-taurine-made-from-bulls-testicles" target="_blank" rel="noopener">tauriinin alkuperä</a></li>
+</ul></div>
+</section>
+
+<section id="v-etiketti">
+  <h2>Etikettitarkistin ja E-koodit</h2>
+  <p class="oma-sivu noprint"><a href="e-koodit.html">Avaa omana sivuna →</a></p>
+  <div class="rel noprint"><a href="#ostos" data-go="ostos">Ostoslista</a><a href="#vitamiinit" data-go="vitamiinit">Ravintoaineet</a></div>
+  <div class="card">
+    <label>Liitä tuotteen ainesosaluettelo</label>
+    <textarea id="lblIn" rows="5" placeholder="esim. sianliha 78 %, vesi, suola, glukoosisiirappi, säilöntäaine (E250), antioksidantti (natriumaskorbaatti), sitruunahappo…"></textarea>
+    <p><label style="color:var(--ink);font-size:0.95rem"><input type="checkbox" id="lblStrict" checked> <b>Tiukka tila:</b> kaikki lisäaineet vältetään (kaikki E-koodit liputetaan)</label></p>
+    <p><button class="btn" id="lblBtn">Tarkista</button></p>
+    <div id="lblOut"></div>
+    <p class="muted">Tarkistin tunnistaa E-koodit sekä lisäaineet, jotka on ilmoitettu nimellä (esim. sitruunahappo, natriumglutamaatti, aspartaami). Lisäksi se tunnistaa piilotetut lähteet, kuten hiivauutteen ja aromit.</p>
+  </div>
+  <div class="card">
+    <h3>Linja: puhtaassa ruoassa ei ole lisäaineita</h3>
+    <p>Tämän sovelluksen 278 reseptissä ei ole yhtään E-koodia, koska ne tehdään raaka-aineista. Tiukka tila on oletuksena päällä. Jokaiselle huolta herättävälle lisäaineelle on merkitty lähde: EU-lainsäädäntö, EFSA, WHO/IARC, FDA tai vertaisarvioitu tutkimus.</p>
+<p>Ilman tiukkaa tilaa tarkistin jakaa lisäaineet kolmeen tasoon: <b>vältä</b> (viranomaisvaroitus, kielto tai IARC-luokitus), <b>kyseenalainen</b> (tutkimusnäyttöä haitoista tai herkkyyksistä) ja <b>• matala riski</b>, joka on silti teollinen lisäaine.</p>
+    <p><b>E330 sitruunahappo</b> ei ole sitruunasta puristettua. Lähes kaikki maailman teollinen sitruunahappo valmistetaan käymisellä mustahomeen (<i>Aspergillus niger</i>) avulla sokeri- tai maissipohjaisista raaka-aineista, pääosin Kiinassa. Molekyyli on kemiallisesti sama kuin hedelmissä, mutta valmistustapa on täysin eri.</p>
+<p>Vuonna 2018 julkaistuissa tapausselostuksissa esitettiin, että valmistuksesta jäävät homejäämät voisivat aiheuttaa herkille tulehdusreaktioita. <span class="muted"><a href="https://pubmed.ncbi.nlm.nih.gov/30128297/" target="_blank" rel="noopener">Sweis ym. 2018</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10779990/" target="_blank" rel="noopener">katsaus sitruunahapon valmistukseen</a></span></p>
+    <p><b>Atsovärit</b> (E102, E110, E122, E124, E129) ja kinoliinikeltainen (E104) vaativat EU:ssa varoitustekstin "voi haitata lasten aktiivisuutta ja tarkkaavaisuutta". <b>Titaanidioksidi (E171)</b> kiellettiin elintarvikkeissa EU:ssa vuonna 2022. <span class="muted"><a href="https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:32008R1333" target="_blank" rel="noopener">EU-asetus 1333/2008</a> · <a href="https://www.efsa.europa.eu/en/news/titanium-dioxide-e171-no-longer-considered-safe-when-used-food-additive" target="_blank" rel="noopener">EFSA 2021</a></span></p>
+    <p class="muted" id="artEti"></p>
+  </div>
+  <div class="card">
+    <h3>E-koodihaku</h3>
+    <div class="row"><div><label>Hae koodilla tai nimellä</label><input id="edbQ" placeholder="esim. E621, glutamaatti, makeutusaine"></div>
+    <div><label>Taso</label><select id="edbL"><option value="">Kaikki</option><option value="3">Vältä</option><option value="2">Kyseenalainen</option><option value="1">• Matala riski</option></select></div></div>
+    <div class="scroll" id="edbOut" style="margin-top:10px"></div>
+  </div>
+  <div class="card">
+    <h3>Ympäristön myrkyt ruoassa – Ruokaviraston turvallisen käytön ohjeet</h3>
+    <p>E-koodeja tärkeämpiä myrkkyjä ovat usein ympäristöstä tulevat yhdisteet. Generaattori noudattaa näitä ohjeita automaattisesti:</p>
+    <ul>
+      <li><b>Kala:</b> isoa, perkaamattomana yli 19 cm:n silakkaa ja Itämeren luonnonlohta alle kouluikäisille ja hedelmällisessä iässä oleville naisille vain kerran kahdessa kuukaudessa. Resepteissä käytetään kaupan silakkafileitä ja kasvatettua lohta. Sisävesien muikkua alle kouluikäisille enintään kaksi kertaa kuukaudessa, minkä generaattori rajaa. Hauki, iso ahven ja kuha keräävät elohopeaa, eikä niitä ole resepteissä.</li>
+      <li><b>Kaneli:</b> kassiakanelin kumariinin vuoksi alle kouluikäisille ei päivittäin. Ceyloninkaneli on turvallisempi.</li>
+      <li><b>Peruna:</b> ei vihreitä tai itäneitä (solaniini).</li>
+      <li><b>Metsäsienet:</b> tunnista laji varmasti. Korvasientä ei käytetä lapsille eikä raskaana oleville tai imettäville.</li>
+      <li><b>Makkarat ja leikkeleet</b> (nitriitti) eivät kuulu tähän ruokavalioon lainkaan.</li>
+    </ul>
+    <p class="muted">Lähde: <a href="https://ruokavirasto.fi/globalassets/elintarvikkeet/ohjeita-kuluttajille/turvallisen-kayton-ohjeet/turvallisenkaytonohjeet_2025.pdf" target="_blank" rel="noopener">Ruokavirasto, Turvallisen käytön ohjeet (2025)</a></p>
+  </div>
+</section>
+
+<section id="v-laskurit">
+  <h2>Laskurit</h2>
+  <div class="card tyokalu" id="laskuri">
+    <p class="muted">Laskurit käyttävät samoja kaavoja kuin ruokavaliogeneraattori: energia Mifflin–St Jeor (aikuiset) ja Schofield (lapset), proteiini painon ja liikunnan mukaan. Työn raskaus ja vapaa-ajan liikunta lasketaan erikseen (FAO/WHO/UNU:n PAL-luokat).</p>
+<p class="muted">Työesimerkit: tosi kevyt = toimisto, kuljettaja · kevyt = opettaja, laboratorio · raskas = hoitotyö, kauppa, varasto · tosi raskas = rakennus, metsä, maatalous, raudoitus. Mitään ei tallenneta.</p>
+    <div class="row">
+      <div><label>Hae perheestä</label><select id="lFam"></select></div>
+      <div><label>Sukupuoli</label><select id="lSex"><option value="f">Nainen / tyttö</option><option value="m">Mies / poika</option></select></div>
+      <div><label>Ikä (v)</label><input type="number" id="lA" min="3" max="100" value="35"></div>
+      <div><label>Paino (kg)</label><input type="number" id="lW" min="10" max="250" step="0.5" value="70"></div>
+      <div><label>Pituus (cm)</label><input type="number" id="lH" min="80" max="220" value="170"></div>
+      <div><label>Vyötärö (cm, napan kohdalta)</label><input type="number" id="lWa" min="40" max="200" placeholder="valinnainen"></div>
+      <div><label>Työn raskaus</label><select id="lWork"><option value="ei">Ei työssä (eläkkeellä, opiskelija, kotona)</option><option value="tkevyt" selected>Tosi kevyt: istumatyö, lähes ei liikettä</option><option value="kevyt">Kevyt: istumatyö + kävelyä tai seisomista</option><option value="raskas">Raskas: seisova ja liikkuva työ, nostelua</option><option value="traskas">Tosi raskas: jatkuvaa ruumiillista työtä</option></select></div>
+      <div><label>Työpäiviä viikossa</label><input type="number" id="lDays" min="0" max="7" step="0.5" value="5"></div>
+      <div><label>Työvuoro (h)</label><input type="number" id="lHrs" min="1" max="16" step="0.5" value="8"></div>
+      <div><label>Vapaa-ajan liikunta</label><select id="lFree"><option value="0">Ei juuri liikuntaa</option><option value="0.05" selected>Vähän (noin 1–2 h viikossa)</option><option value="0.12">Kohtalaisesti (noin 3–5 h viikossa)</option><option value="0.25">Paljon (noin 6–10 h viikossa)</option><option value="0.4">Erittäin paljon (yli 10 h, kova harjoittelu)</option></select></div>
+      <div><label>Tavoite</label><select id="lGoal"><option value="keep">Terveellinen ylläpito</option><option value="lose">Laihdutus</option><option value="gain">Lihasmassan kasvatus</option><option value="recomp">Kehonkoostumus (rasvaa pois, lihasta tilalle)</option></select></div>
+      <div id="lPaceW"><label>Laihtumistahti</label><select id="lPace"><option value="0.25">Maltillinen: 0,25 kg viikossa</option><option value="0.5" selected>Suositeltu: 0,5 kg viikossa</option><option value="0.75">Reipas: 0,75 kg viikossa</option><option value="1">Nopea: 1 kg viikossa (vain jos BMI on vähintään 30)</option></select></div>
+      <div><label style="display:flex;gap:6px;align-items:center;color:var(--ink)"><input type="checkbox" id="lStr"> Voimaharjoittelua vähintään 1 h / vko</label></div>
+    </div>
+  </div>
+  <div class="lres" id="lRes"></div>
+</section>
+
+<section id="v-vauva" class="info">
+  <h2>Näin teet vauvallesi itse terveelliset soseet</h2>
+  <div class="card">
+    <h3>Miksi tehdä soseet itse</h3>
+    <p>Teimme omille lapsillemme kaikki soseet itse. Kerran viikossa keitettiin ja soseutettiin viikon annokset, jaettiin ne pakastusrasioihin ja pakastettiin. Arkena rasia siirrettiin illalla jääkaappiin sulamaan, ja ruoka oli valmiina seuraavana päivänä. Työ vie viikossa noin kaksi tuntia, ja tiedät tarkalleen, mitä lapsesi syö: ei sakeuttamisaineita, ei lisättyä sokeria eikä aromeja. Pelkkää ruokaa.</p>
+    <p>Tämä sivu kokoaa, mitä soseissa kannattaa olla, missä iässä mitäkin aloitetaan, mitä alle 1-vuotiaalle ei anneta ja miten soseet säilytetään turvallisesti. Pohjana ovat suomalaiset lapsiperheiden ruokasuositukset (<i>Syödään yhdessä</i>, 3. painos 2026), Ruokaviraston turvallisen käytön ohjeet sekä WHO:n ja eurooppalaisen lastengastroenterologien järjestön ESPGHANin suositukset.</p>
+<p>Siinä missä suomalainen suositus ja kansainvälinen näyttö eroavat, kerromme, kumman linjan valitsimme ja miksi.</p>
+    <p class="muted">Vitruviuksen ruokalistageneraattori on tarkoitettu 3 vuotta täyttäneille. Alle 3-vuotias syö painoonsa nähden paljon ruokaa ja kestää vierasaineita huonommin, joten hänen ruokavalionsa kannattaa suunnitella erikseen ja neuvolan kanssa.</p>
+  </div>
+
+  <div class="card">
+    <h3>Milloin kiinteät aloitetaan</h3>
+    <p>Rintamaito riittää useimmille terveille vauvoille ainoaksi ravinnoksi 4–6 ensimmäisen kuukauden ajan, D-vitamiinia lukuun ottamatta. Kiinteät ruoat aloitetaan noin 4–6 kuukauden iässä vauvan valmiuksien mukaan ja viimeistään puolen vuoden iässä. Pelkkää korviketta saavalle kiinteitä aletaan antaa noin 4 kuukauden iässä.</p>
+<p>Aloitusta ei kannata lykätä, koska yli puoli vuotta jatkuva pelkkä imetys lisää raudan, sinkin ja proteiinin puutteen riskiä. <span class="muted"><a href="https://urn.fi/URN:ISBN:978-952-408-764-3" target="_blank" rel="noopener">Syödään yhdessä 2026, s. 79–85</a></span></p>
+    <p>Ensimmäiset annokset ovat maisteluita: lusikan kärjellisestä muutamaan teelusikalliseen imetyksen tai pullon jälkeen. Määrää kasvatetaan vauvan viestien mukaan. Vauva näyttää kyllä, milloin on saanut tarpeeksi.</p>
+    <p>Suomalaisen suosituksen järjestys menee näin:</p>
+    <ul>
+      <li><b>4–6 kk:</b> kasvikset, peruna, marjat ja hedelmät soseina.</li>
+      <li><b>Noin 5 kk:</b> viljat (puurot), kala, broileri, kalkkuna, muu liha ja kananmuna.</li>
+      <li><b>Noin 6 kk:</b> palkokasvit soseutettuina ja karkeammat rakenteet, kuten haarukalla hienonnettu ruoka ja ensimmäiset sormiruoat.</li>
+      <li><b>Noin 10 kk:</b> kaikki ruoka-aineryhmät ovat käytössä, ja maustamatonta jogurttia tai viiliä voi antaa pieniä määriä.</li>
+      <li><b>1 v:</b> lapsi syö perheen ruokaa perheen ateriarytmissä, kunhan ruoka on vähäsuolaista.</li>
+    </ul>
+    <p>Kananmunaa ja maapähkinää ei kannata pantata. Kun niitä tarjotaan jo ennen puolen vuoden ikää, niille herkistyminen voi vähentyä. Maapähkinä annetaan hienoksi jauhettuna tai voina soseeseen sekoitettuna, ei koskaan kokonaisena. <span class="muted"><a href="https://urn.fi/URN:ISBN:978-952-408-764-3" target="_blank" rel="noopener">Syödään yhdessä 2026, s. 84–89</a> · <a href="https://www.ruokavirasto.fi/teemat/terveytta-edistava-ruokavalio/ravitsemus--ja-ruokasuositukset/usein-kysyttya-ravitsemussuosituksista/imevaisikaisten-ja-lasten-ruokavalio/" target="_blank" rel="noopener">Ruokavirasto: imeväisikäisten ruokavalio</a></span></p>
+  </div>
+
+  <div class="card">
+    <h3>Liha, kala ja kananmuna kuuluvat vauvan ruokaan joka päivä</h3>
+    <p>Tässä kohtaa olemme suomalaista suositusta tiukempia. Suomalainen suositus antaa lihaa ja kalaa pieninä määrinä (aluksi teelusikallinen, myöhemmin 1–1,5 ruokalusikallista soseannosta kohden) ja vain toisella pääaterioista. Käytännössä moni vauva saa niistä vain maistiaisen, ja ruokavalio jää kasvispainotteiseksi juuri iässä, jossa raudan tarve on suurimmillaan.</p>
+    <p>Syy on biologinen. Vauvan syntyessä saamat rautavarastot hupenevat noin puolen vuoden iässä. Sen jälkeen 6–12 kuukauden ikäinen tarvitsee rautaa painoonsa nähden enemmän kuin aikuinen, noin 0,9–1,3 mg painokiloa kohden päivässä. Lihan ja kalan hemirauta imeytyy noin neljänneksen tehokkuudella, kasvisten rauta selvästi huonommin.</p>
+<p>Liha on myös vauvan paras sinkin lähde, ja kalan saanti näkyy suoraan DHA-rasvahapon pitoisuudessa. ESPGHAN suosittaa, että jokainen vauva saa rautapitoisia lisäruokia, kuten lihaa. <span class="muted"><a href="https://doi.org/10.1097/MPG.0000000000001454" target="_blank" rel="noopener">Fewtrell ym., ESPGHAN, J Pediatr Gastroenterol Nutr 2017</a></span></p>
+    <p>WHO meni vuonna 2023 vielä pidemmälle: 6–23 kuukauden ikäisten pitää syödä eläinperäisiä ruokia, kuten lihaa, kalaa tai kananmunaa, <b>päivittäin</b>. Perusteluna on, että niiden ravintoainetiheys on suurempi kuin viljan, ja tärkkelyspitoiset perusruoat ovat huonoja raudan, sinkin ja B12-vitamiinin lähteitä. <span class="muted"><a href="https://www.who.int/publications/i/item/9789240081864" target="_blank" rel="noopener">WHO Guideline for complementary feeding of infants and young children 6–23 months, 2023</a></span></p>
+    <p>Meidän linjamme: kun liha, kala ja kananmuna on aloitettu noin 5–6 kuukauden iässä, niitä on vauvan ruoassa joka päivä, ja annos kasvaa nopeasti teelusikallisesta 1–2 ruokalusikalliseen (noin 15–25 g).</p>
+<p>Proteiinia ei silti kannata kasata: alle 1-vuotias tarvitsee sitä noin 1,1 g painokiloa kohden päivässä, ja rintamaito tai korvike kattaa siitä suuren osan. Yksi kunnon liha-, kala- tai munaosuus päivässä riittää hyvin.</p>
+    <ul>
+      <li><b>Liha:</b> naudan, porsaan, lampaan ja riistan jauheliha, broileri ja kalkkuna. Valitse maustamaton, pelkkää lihaa sisältävä jauheliha. Naudanliha luomuna tai tuottajalta, joka ei käytä Bovaer-rehulisää. Siipikarja ja jauheliha kypsennetään aina läpikypsiksi.</li>
+      <li><b>Kala:</b> kasvatettu kirjolohi ja lohi, seiti ja särki sopivat ilman rajoituksia. Itämeren ja sisävesien petokaloissa on rajat (alla).</li>
+      <li><b>Kananmuna:</b> aina kypsennettynä. Keitetty kananmuna hienonnetaan soseeseen, ja myöhemmin munakas toimii sormiruokana.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Öljyksi oliiviöljy, omega-3 kalasta ja maidosta</h3>
+    <p>Suomalainen suositus neuvoo lisäämään soseeseen tarvittaessa rypsiöljyä, koska siinä on kasviperäistä alfalinoleenihappoa. Me käytimme ja käytämme ekstra-neitsytoliiviöljyä. Se on kylmäpuristettua, siinä on vähän monityydyttymättömiä rasvoja, jotka härskiintyvät kuumennettaessa, ja sen ainesosaluettelossa on yksi rivi.</p>
+    <p>Rypsiöljyssä on luonnostaan erukahappoa. EFSA arvioi vuonna 2016, että keskimääräinen saanti on turvallisella tasolla, mutta paljon altistuvilla vauvoilla ja lapsilla saanti voi nousta siedettävän päiväsaannin (7 mg/kg) tasolle. Vauvoilla pääasiallinen lähde oli äidinmaidonkorvike.</p>
+<p>EU kiristi rajoja: korvikkeessa erukahappoa saa olla enintään 1 % rasvasta ja öljyissä enintään 20 g/kg. <span class="muted"><a href="https://www.efsa.europa.eu/en/efsajournal/pub/4593" target="_blank" rel="noopener">EFSA Journal 2016;14(11):4593</a> · <a href="https://eur-lex.europa.eu/eli/reg/2019/1870/oj" target="_blank" rel="noopener">Asetus (EU) 2019/1870</a></span></p>
+    <p>Rypsiöljyn tärkein peruste on omega-3, mutta vauva saa tärkeimmän omega-3-rasvahapon, DHA:n, valmiina muualta. Rintamaito sisältää DHA:ta sen mukaan, mitä äiti syö: rasvakoostumus näkyy maidossa jo muutamassa tunnissa, ja imettävälle suositellaan kalaa 2–3 kertaa viikossa.</p>
+<p>Äidinmaidonkorvikkeessa ja vieroitusvalmisteessa DHA on ollut EU:ssa pakollinen helmikuusta 2020 lähtien, 20–50 mg sataa kilokaloria kohden. Kun kala tulee vauvan omaan ruokaan, sieltä tulee lisää. <span class="muted"><a href="https://eur-lex.europa.eu/eli/reg_del/2016/127/oj" target="_blank" rel="noopener">Delegoitu asetus (EU) 2016/127, liitteet I–II</a> · <a href="https://urn.fi/URN:ISBN:978-952-408-764-3" target="_blank" rel="noopener">Syödään yhdessä 2026, s. 76</a></span></p>
+    <p>Öljyä lisätään teelusikallinen soseannokseen silloin, kun soseessa ei ole muuta rasvaa (esimerkiksi peruna-porkkanasose). Liha- ja kalasoseissa rasvaa on jo valmiiksi.</p>
+  </div>
+
+  <div class="card">
+    <h3>Mitä alle 1-vuotiaalle ei anneta</h3>
+    <p>Lista on pitkä, mutta jokaiselle kohdalle on syy. Vauvan munuaiset, suolisto ja kyky käsitellä vierasaineita ovat vielä kehittymättömiä, ja hän syö painoonsa nähden paljon.</p>
+    <ul>
+      <li><b>Suola:</b> ei lainkaan, ei myöskään suolaa sisältäviä elintarvikkeita, kuten leikkeleitä, juustoa tai liemikuutioita. Liika natrium kuormittaa munuaisia. 1–3-vuotiaalle alle 2 g suolaa päivässä.</li>
+      <li><b>Sokeri ja mehut:</b> ei lisättyä sokeria eikä mehuja, ei edes tuoremehua.</li>
+      <li><b>Hunaja:</b> ei ennen vuoden ikää, koska siinä voi olla <i>Clostridium botulinum</i> -bakteerin itiöitä, jotka aiheuttavat imeväisbotulismia.</li>
+      <li><b>Lehmänmaito juomana:</b> ei ennen vuoden ikää. Ruoanlaitossa pieni määrä on sallittu, ja maustamatonta jogurttia tai viiliä voi antaa noin 10 kuukaudesta. Riisijuomaa ei anneta lainkaan (arseeni).</li>
+      <li><b>Maksa:</b> ei vauvoille, koska A-vitamiinia kertyy liikaa. Myöhemminkin maksaruokia rajoitetusti.</li>
+      <li><b>Makkarat, nakit ja leikkeleet:</b> ei vauvoille (nitriitti ja suola).</li>
+      <li><b>Nitraattia keräävät kasvikset:</b> pinaatti, nokkonen, punajuuri, lehtisalaatit ja rucola, kiinankaali, lehtikaali, kyssäkaali, kurpitsa (kesäkurpitsa sopii), retiisi, varsiselleri, fenkoli, tuoreet yrtit, idut, juuresten naatit, juuresmehut ja vihersmoothiet. Vauvalla nitraatista muodostuva nitriitti heikentää veren hapenkuljetusta. Varhaisperunaa ei anneta totuttelun alussa.</li>
+      <li><b>Öljykasvien siemenet</b> (pellava, chia, hamppu, seesami, auringonkukka, kurpitsa, unikko): ei vauvoille kadmiumin vuoksi. Sama koskee kaakaota.</li>
+      <li><b>Muut:</b> yrttiteet, kassiakaneli (kumariini), merilevä, korvasieni ja kasviperäiset ravintolisät. Ulkomaiset pakastemarjat kuumennetaan (90 °C 5 minuuttia tai keitetään 2 minuuttia) noroviruksen vuoksi. Kotimaiset voi antaa sellaisenaan.</li>
+    </ul>
+    <p class="muted"><a href="https://www.ruokavirasto.fi/turvallisenkaytonohjeet" target="_blank" rel="noopener">Ruokavirasto: elintarvikkeiden turvallisen käytön ohjeet</a> · <a href="https://www.ruokavirasto.fi/nitraatti" target="_blank" rel="noopener">Ruokavirasto: nitraatti</a> · <a href="https://www.ruokavirasto.fi/arseenijariisi" target="_blank" rel="noopener">Ruokavirasto: arseeni ja riisi</a></p>
+  </div>
+
+  <div class="card">
+    <h3>Kala: mitä ja kuinka usein</h3>
+    <p>Kala on vauvalle hyvä D-vitamiinin, jodin, seleenin ja DHA:n lähde, mutta osassa kotimaisista kaloista on dioksiineja ja elohopeaa. Ruokavirasto antaa alle kouluikäisille seuraavat rajat (riskinarvioinnissa pienen lapsen kala-annos on 50 g):</p>
+    <ul>
+      <li><b>Ilman rajoituksia:</b> kasvatettu kala (kirjolohi, lohi), seiti, sisävesien särki ja säilyketonnikala.</li>
+      <li><b>Kerran viikossa:</b> sisävesien kuha, lahna, siika, ahven tai hauki.</li>
+      <li><b>1–2 kertaa kuukaudessa:</b> Itämeren taimen, kuha, lahna, siika, ahven, hauki tai muikku.</li>
+      <li><b>Kerran kahdessa kuukaudessa:</b> luonnonlohi, nahkiainen tai yli 19-senttinen perkaamaton silakka.</li>
+    </ul>
+    <p>Vauvan perusvalinta on siis kasvatettu kirjolohi tai lohi ja seiti. Poista ruodot huolellisesti. <span class="muted"><a href="https://www.ruokavirasto.fi/kalansyontisuositus" target="_blank" rel="noopener">Ruokavirasto: kalansyöntisuositus</a></span></p>
+  </div>
+
+  <div class="card">
+    <h3>Viikon sosepäivä käytännössä</h3>
+    <p>Valitse viikolle 2–3 kasvis- tai juurespohjaa ja 2–3 proteiinia, niin vauva saa vaihtelua ilman, että teet kymmentä eri sosetta. Esimerkki yhden viikon satsista 7–9 kuukauden ikäiselle:</p>
+    <ul>
+      <li><b>Peruna–porkkana–broileri:</b> 300 g perunaa, 300 g porkkanaa ja 250 g broilerin jauhelihaa tai fileetä.</li>
+      <li><b>Bataatti–parsakaali–kirjolohi:</b> 300 g bataattia, 200 g parsakaalia ja 250 g ruodotonta kirjolohifileetä.</li>
+      <li><b>Lanttu–kukkakaali–naudanliha:</b> 300 g lanttua, 200 g kukkakaalia ja 250 g luomunaudan jauhelihaa.</li>
+      <li><b>Aamupuuro:</b> kaura-, ohra- tai tattarihiutaleista vedellä, rintamaidolla tai korvikkeella. Mukaan marja- tai omenasosetta.</li>
+      <li><b>Marjat ja hedelmät:</b> kotimaiset mustikat sellaisenaan soseutettuina, omena ja päärynä kypsennettyinä.</li>
+    </ul>
+    <p><b>Valmistus:</b> kuori ja paloittele kasvikset ja keitä ne pehmeiksi pienessä määrässä vettä. Kypsennä liha tai kala erikseen läpikypsäksi. Soseuta yhdessä, ja ohenna keitinvedellä, rintamaidolla tai korvikkeella. Lisää oliiviöljy vasta lopuksi. Aluksi sose tehdään sileäksi, 6 kuukaudesta alkaen karkeammaksi ja 8–10 kuukauden iässä haarukalla hienonnetuksi.</p>
+<p>Rakenteen karkeneminen on tärkeää: se harjoittaa suun lihaksia ja puhetta, ja liian pitkään sileää sosetta syönyt lapsi vierastaa usein paloja.</p>
+    <p><b>Sormiruoat</b> kulkevat soseiden rinnalla noin puolesta vuodesta lähtien: isoja, pehmeitä paloja, joista ei irtoa kovia palasia, kuten höyrytetty parsakaalin kukka, keitetty peruna tai porkkanatikku ja kypsä kala. Mitä pienempi lapsi, sitä isompi pala, koska kämmenotteella vauva saa isosta palasta paremmin kiinni.</p>
+<p>Pähkinät annetaan hienoksi jauhettuina, viinirypäleet ja kirsikkatomaatit pituussuunnassa neljään osaan leikattuina.</p>
+  </div>
+
+  <div class="card">
+    <h3>Jäähdytys, pakastus ja lämmitys</h3>
+    <p>Itse tehdyn soseen suurin riski ei ole raaka-aine vaan säilytys. Bakteerit lisääntyvät nopeimmin +6 ja +60 asteen välillä. Jos ruoka on tällä vaaravyöhykkeellä yli kaksi tuntia, siihen voi muodostua myrkkyjä, joita uudelleenkuumennus ei tuhoa.</p>
+    <ul>
+      <li><b>Jäähdytä nopeasti:</b> jaa sose heti valmistuttua pieniin rasioihin tai ohueksi kerrokseksi ja upota astia kylmään veteen. Siirrä jääkaappiin, kun sose on jäähtynyt, ja pakastimeen saman päivän aikana.</li>
+      <li><b>Pakastusrasiat:</b> käytä pakastukseen tarkoitettuja, kannellisia rasioita yhden aterian annoksina (50–150 g). Merkitse kanteen sisältö ja päivämäärä. Pakastimessa (−18 °C) valmis ruoka säilyy 3–4 kuukautta, mutta viikon satsi syödään luontevasti 1–2 viikossa.</li>
+      <li><b>Jääkaapissa:</b> Ruokaviraston ohjeen mukaan valmis ruoka säilyy 3–4 vuorokautta ja puuro 1–2 vuorokautta. Vauvan soseissa pidimme rajan varmuuden vuoksi kahdessa vuorokaudessa.</li>
+      <li><b>Sulatus jääkaapissa</b> edellisenä iltana, ei pöydällä.</li>
+      <li><b>Lämmitys:</b> kuumenna kauttaaltaan kuumaksi, sekoita mikroaaltouunissa välillä, ja anna jäähtyä syöttölämpöiseksi. Kokeile lämpöä ennen syöttämistä.</li>
+      <li><b>Lautasen tähteet pois:</b> syötöstä jäänyttä, huoneenlämmössä ollutta ruokaa ei säästetä. Ota annos rasiasta erilliseen kuppiin, jos et ole varma, syökö vauva koko rasian.</li>
+    </ul>
+    <p class="muted"><a href="https://www.ruokavirasto.fi/globalassets/tietoa-meista/julkaisut/esitteet/elintarvikkeet/nikseja_ja_neuvoja_turvalliseen_ruoanlaittoon_esite.pdf" target="_blank" rel="noopener">Ruokavirasto: Niksejä ja neuvoja turvalliseen ruoanlaittoon</a> · <a href="https://urn.fi/URN:ISBN:978-952-408-764-3" target="_blank" rel="noopener">Syödään yhdessä 2026, s. 126</a></p>
+  </div>
+
+  <div class="card">
+    <h3>D-vitamiini vauvalle</h3>
+    <p>D-vitamiinilisä aloitetaan kahden viikon iässä. Määrä riippuu siitä, paljonko vauva saa korviketta, koska korvikkeeseen on lisätty D-vitamiinia:</p>
+    <ul>
+      <li>täysimetetty tai alle 500 ml korviketta päivässä: <b>10 µg</b></li>
+      <li>500–800 ml korviketta päivässä: <b>6 µg</b></li>
+      <li>yli 800 ml korviketta päivässä: <b>2 µg</b></li>
+    </ul>
+    <p>Korvikemäärään lasketaan mukaan D-vitaminoidut vellit ja puurot. 1-vuotias saa 10 µg ja 2–17-vuotias 7,5 µg päivässä ympäri vuoden. Valitse öljypohjainen D3-tippa ilman makeutusaineita, aromeja ja väriaineita. <span class="muted"><a href="https://urn.fi/URN:ISBN:978-952-408-764-3" target="_blank" rel="noopener">Syödään yhdessä 2026, s. 84 ja 91</a></span></p>
+  </div>
+
+  <div class="card">
+    <h3>Vuoden iästä perheen pöytään</h3>
+    <p>Yksivuotias siirtyy perheen ateriarytmiin ja syö samaa ruokaa kuin muut, kunhan se on tehty vähäsuolaiseksi. Aikuinen voi lisätä suolaa omaan annokseensa. Kun koko perheen ruoka on tehty puhtaista raaka-aineista ilman lisäaineita, erillistä lastenruokaa ei tarvita.</p>
+    <p>Kun lapsi täyttää 3 vuotta, hänet voi lisätä <a href="./">ruokalistageneraattoriin</a>, joka laskee annokset ja ravintoaineet jokaiselle perheenjäsenelle erikseen ja pitää sinkin, kuparin, A-vitamiinin ja seleenin pienten lasten tiukempien ylärajojen alla.</p>
+    <p class="muted">Tämä sivu ei korvaa neuvolan ohjeita. Jos vauvalla on allergioita, kasvun huolia tai muu erityistilanne, sovi ruokavaliosta neuvolan kanssa.</p>
+  </div>
+</section>

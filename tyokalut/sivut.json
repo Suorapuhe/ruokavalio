@@ -1,0 +1,1370 @@
+[
+ {
+  "url": "/e-koodit.html",
+  "title": "E-koodit: 266 lisäaineen hakemisto ja riskit",
+  "type": "e-koodihakemisto",
+  "kind": "hub"
+ },
+ {
+  "url": "/e-koodit/antioksidantit.html",
+  "title": "Antioksidantit (E300–E392): mitkä kannattaa välttää?",
+  "type": "e-koodiryhma",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/arominvahventeet.html",
+  "title": "Arominvahventeet (E620–E650): mitkä ovat kyseenalaisia?",
+  "type": "e-koodiryhma",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/e250.html",
+  "title": "E250 nitriitti makkarassa: onko se haitallinen?",
+  "type": "e-koodi",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/e330.html",
+  "title": "E330 sitruunahappo (teollinen): onko se haitallinen?",
+  "type": "e-koodi",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/e407.html",
+  "title": "E407 karrageeni: onko se haitallinen?",
+  "type": "e-koodi",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/e450.html",
+  "title": "E450 lisäaine (difosfaatit): onko se haitallinen?",
+  "type": "e-koodi",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/e471.html",
+  "title": "E471 lisäaine: mitä mono- ja diglyseridit ovat?",
+  "type": "e-koodi",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/e621.html",
+  "title": "E621 natriumglutamaatti (MSG): onko se haitallinen?",
+  "type": "e-koodi",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/e951.html",
+  "title": "E951 aspartaami: aiheuttaako se syöpää?",
+  "type": "e-koodi",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/emulgointiaineet.html",
+  "title": "Emulgointiaineet (E322–E495): mitkä ovat kyseenalaisia?",
+  "type": "e-koodiryhma",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/happamuudensaatoaineet.html",
+  "title": "Happamuudensäätöaineet: mitkä ovat kyseenalaisia?",
+  "type": "e-koodiryhma",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/makeutusaineet.html",
+  "title": "Makeutusaineet (E420–E969): mitkä kannattaa välttää?",
+  "type": "e-koodiryhma",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/muut-lisaaineet.html",
+  "title": "Muut lisäaineet (E290–E1521): mitkä kannattaa välttää?",
+  "type": "e-koodiryhma",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/paakkuuntumisenestoaineet.html",
+  "title": "Paakkuuntumisenestoaineet: mitkä kannattaa välttää?",
+  "type": "e-koodiryhma",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/sailontaaineet.html",
+  "title": "Säilöntäaineet (E200–E1105): mitkä kannattaa välttää?",
+  "type": "e-koodiryhma",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/sakeuttamisaineet.html",
+  "title": "Sakeuttamis-, hyytelöimis- ja stabilointiaineet – E-koodit",
+  "type": "e-koodiryhma",
+  "kind": "item"
+ },
+ {
+  "url": "/e-koodit/variaineet.html",
+  "title": "Väriaineet (E100–E585): mitkä kannattaa välttää?",
+  "type": "e-koodiryhma",
+  "kind": "item"
+ },
+ {
+  "url": "/juomat.html",
+  "title": "Juomat: vesi, kahvi ja energiajuomat | Vitruvius",
+  "type": "info",
+  "kind": "hub"
+ },
+ {
+  "url": "/kokkausopas.html",
+  "title": "Kokkausopas: esivalmistelut ja paistaminen | Vitruvius",
+  "type": "info",
+  "kind": "hub"
+ },
+ {
+  "url": "/laskurit.html",
+  "title": "BMI-, energia- ja proteiinilaskuri | Vitruvius",
+  "type": "info",
+  "kind": "hub"
+ },
+ {
+  "url": "/liikunta.html",
+  "title": "Liikunta ja pitkäikäisyys: askeleet, voima ja kunto",
+  "type": "info",
+  "kind": "hub"
+ },
+ {
+  "url": "/mihin-tama-perustuu.html",
+  "title": "Mihin ruokavaliogeneraattori perustuu? | Vitruvius",
+  "type": "info",
+  "kind": "hub"
+ },
+ {
+  "url": "/ravitsemuksen-laatu.html",
+  "title": "Ravitsemuksen laatu 0–100: mitä luvut tarkoittavat",
+  "type": "info",
+  "kind": "hub"
+ },
+ {
+  "url": "/reseptit.html",
+  "title": "Reseptit: 268 puhdasta kotiruokareseptiä | Vitruvius",
+  "type": "reseptihakemisto",
+  "kind": "hub"
+ },
+ {
+  "url": "/reseptit/aamupalat.html",
+  "title": "Aamupalat: 74 reseptiä | Vitruvius",
+  "type": "reseptikategoria",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/aamusmoothie-jogurtti-kaura-banaani-mustikka-ja-mantelit.html",
+  "title": "Aamusmoothie: jogurtti, kaura, banaani, mustikka ja mantelit",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broileri-kantarellikastike-ja-basmatiriisi.html",
+  "title": "Broileri-kantarellikastike ja basmatiriisi – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broileri-kasviswokki-ja-basmatiriisi.html",
+  "title": "Broileri-kasviswokki ja basmatiriisi – resepti, 25 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broileri-kesakurpitsapannu-ja-basmatiriisi.html",
+  "title": "Broileri-kesäkurpitsapannu ja basmatiriisi – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broileri-kukkakaalikastike-ja-basmatiriisi.html",
+  "title": "Broileri-kukkakaalikastike ja basmatiriisi – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broileri-paprikapata-ja-basmatiriisi.html",
+  "title": "Broileri-paprikapata ja basmatiriisi – resepti, 35 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broileri-parsakaalivuoka.html",
+  "title": "Broileri-parsakaalivuoka – resepti, 45 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broileri-pinaattikastike-ja-basmatiriisi.html",
+  "title": "Broileri-pinaattikastike ja basmatiriisi – resepti, 25 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broileri-purjokastike-ja-basmatiriisi.html",
+  "title": "Broileri-purjokastike ja basmatiriisi – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broileri-riisipata-uunissa.html",
+  "title": "Broileri-riisipata uunissa – resepti, 50 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broileri-sienikastike-ja-basmatiriisi.html",
+  "title": "Broileri-sienikastike ja basmatiriisi – resepti, 25 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broileri-tomaattikastike-ja-basmatiriisi.html",
+  "title": "Broileri-tomaattikastike ja basmatiriisi – resepti, 25 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broilerikastike-ja-basmatiriisi.html",
+  "title": "Broilerikastike ja basmatiriisi – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broilerikeitto.html",
+  "title": "Broilerikeitto – resepti, 30 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broilerikiusaus.html",
+  "title": "Broilerikiusaus – resepti, 60 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/broilerin-koipireidet-tomaattikastikkeessa-uunissa-ja-basmatiriisi.html",
+  "title": "Broilerin koipireidet tomaattikastikkeessa uunissa ja…",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/currybroileri-ja-basmatiriisi.html",
+  "title": "Currybroileri ja basmatiriisi – resepti, 30 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/folioon-kypsennetty-lohi-uudet-perunat-ja-tomaattisalaatti.html",
+  "title": "Folioon kypsennetty lohi, uudet perunat ja tomaattisalaatti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/haudutettu-porsaanpaisti-perunat-ja-ruskea-kastike.html",
+  "title": "Haudutettu porsaanpaisti, perunat ja ruskea kastike",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/haudutettu-porsas-perunat-ja-hapankaali.html",
+  "title": "Haudutettu porsas, perunat ja hapankaali – resepti, 120 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/hedelmasalaatti-ja-jogurtti.html",
+  "title": "Hedelmäsalaatti ja jogurtti – resepti, 8 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/herkkusienimunakas-ja-ruisleipa.html",
+  "title": "Herkkusienimunakas ja ruisleipä – resepti, 15 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/hernekeitto-ja-ruskistetut-porsaan-kylkikuutiot.html",
+  "title": "Hernekeitto ja ruskistetut porsaan kylkikuutiot – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/hirssipuuro-ja-banaani-gluteeniton.html",
+  "title": "Hirssipuuro ja banaani (gluteeniton) – resepti, 25 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/hirssipuuro-mansikoilla-gluteeniton.html",
+  "title": "Hirssipuuro mansikoilla (gluteeniton) – resepti, 25 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/hirssipuuro-paarynalla-ja-kanelilla-gluteeniton.html",
+  "title": "Hirssipuuro päärynällä ja kanelilla (gluteeniton) – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/iltapuuro-hirssipuuro-ja-mansikat-gluteeniton.html",
+  "title": "Iltapuuro: hirssipuuro ja mansikat (gluteeniton) – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/iltapuuro-kaurapuuro-maitoon-ja-puolukat.html",
+  "title": "Iltapuuro: kaurapuuro maitoon ja puolukat – resepti, 10 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/iltapuuro-mannapuuro-ja-mustikat.html",
+  "title": "Iltapuuro: mannapuuro ja mustikat – resepti, 10 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/iltapuuro-mannapuuro-ja-omena.html",
+  "title": "Iltapuuro: mannapuuro ja omena – resepti, 10 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/iltapuuro-ohrapuuro-maitoon-ja-puolukat.html",
+  "title": "Iltapuuro: ohrapuuro maitoon ja puolukat – resepti, 10 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/iltapuuro-ruispuuro-ja-puolukat.html",
+  "title": "Iltapuuro: ruispuuro ja puolukat – resepti, 15 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/iltapuuro-tattaripuuro-ja-puolukat-gluteeniton.html",
+  "title": "Iltapuuro: tattaripuuro ja puolukat (gluteeniton) – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/itse-tehdyt-kalapuikot-perunamuusi-ja-porkkanaraaste.html",
+  "title": "Itse tehdyt kalapuikot, perunamuusi ja porkkanaraaste",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/itse-tehty-pyttipannu-ja-paistettu-kananmuna.html",
+  "title": "Itse tehty pyttipannu ja paistettu kananmuna – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/jauheliha-kaalikeitto.html",
+  "title": "Jauheliha-kaalikeitto – resepti, 40 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/jauheliha-makaronikeitto.html",
+  "title": "Jauheliha-makaronikeitto – resepti, 30 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/jauheliha-minestrone.html",
+  "title": "Jauheliha-minestrone – resepti, 40 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/jauheliha-papuchili-ja-basmatiriisi.html",
+  "title": "Jauheliha-papuchili ja basmatiriisi – resepti, 35 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/jauheliha-pastavuoka-tomaatilla-ja-juustolla.html",
+  "title": "Jauheliha-pastavuoka tomaatilla ja juustolla – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/jauheliha-perunasoselaatikko.html",
+  "title": "Jauheliha-perunasoselaatikko – resepti, 50 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/jauhelihakastike-ja-keitetyt-perunat.html",
+  "title": "Jauhelihakastike ja keitetyt perunat – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/jauhelihakastike-ja-taysjyvamakaroni.html",
+  "title": "Jauhelihakastike ja täysjyvämakaroni – resepti, 25 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/jauhelihakeitto.html",
+  "title": "Jauhelihakeitto – resepti, 35 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/jauhelihakiusaus.html",
+  "title": "Jauhelihakiusaus – resepti, 60 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/jauhelihapihvit-keitetyt-perunat-ja-ruskea-kastike.html",
+  "title": "Jauhelihapihvit, keitetyt perunat ja ruskea kastike",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/jauhelihapihvit-perunamuusi-ja-sipulikastike.html",
+  "title": "Jauhelihapihvit, perunamuusi ja sipulikastike – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/juustomunakas-ja-ruisleipa.html",
+  "title": "Juustomunakas ja ruisleipä – resepti, 10 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kaali-porkkanaraaste-ja-keitetty-kananmuna.html",
+  "title": "Kaali-porkkanaraaste ja keitetty kananmuna – resepti, 12 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kaalikeitto-naudanlihalla.html",
+  "title": "Kaalikeitto naudanlihalla – resepti, 90 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kaalilaatikko-ilman-siirappia.html",
+  "title": "Kaalilaatikko ilman siirappia – resepti, 90 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kalakastike-ja-keitetyt-perunat.html",
+  "title": "Kalakastike ja keitetyt perunat – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kalakeitto-lohesta-ja-seista.html",
+  "title": "Kalakeitto lohesta ja seistä – resepti, 35 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kalkkuna-paprikapata-ja-basmatiriisi.html",
+  "title": "Kalkkuna-paprikapata ja basmatiriisi – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kalkkuna-pastavuoka.html",
+  "title": "Kalkkuna-pastavuoka – resepti, 40 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kalkkunajauhelihakastike-ja-taysjyvapasta.html",
+  "title": "Kalkkunajauhelihakastike ja täysjyväpasta – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kalkkunamureke-perunat-ja-kaalisalaatti.html",
+  "title": "Kalkkunamureke, perunat ja kaalisalaatti – resepti, 75 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kalkkunapihvit-uuniperunat-ja-kaalisalaatti.html",
+  "title": "Kalkkunapihvit, uuniperunat ja kaalisalaatti – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kalkkunapyorykat-ja-tomaattipasta.html",
+  "title": "Kalkkunapyörykät ja tomaattipasta – resepti, 35 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kalkkunapyorykat-perunamuusi-ja-porkkanaraaste.html",
+  "title": "Kalkkunapyörykät, perunamuusi ja porkkanaraaste – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kalkkunapyorykat-ruskeassa-kastikkeessa-perunat-ja-kurkku.html",
+  "title": "Kalkkunapyörykät ruskeassa kastikkeessa, perunat ja kurkku",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kalkkunapyorykoita-juureskeitossa.html",
+  "title": "Kalkkunapyöryköitä juureskeitossa – resepti, 45 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kana-riisikeitto.html",
+  "title": "Kana-riisikeitto – resepti, 35 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kananmunasalaatti-ja-ruisleipa.html",
+  "title": "Kananmunasalaatti ja ruisleipä – resepti, 15 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kantarellikastike-keitetyt-perunat-ja-naudan-paistipihvi.html",
+  "title": "Kantarellikastike, keitetyt perunat ja naudan paistipihvi",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/karjalanpaisti-ja-perunat.html",
+  "title": "Karjalanpaisti ja perunat – resepti, 200 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/karjalanpiirakat-ja-munavoi.html",
+  "title": "Karjalanpiirakat ja munavoi – resepti, 90 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kasvissosekeitto-ja-paistetut-broilerisuikaleet.html",
+  "title": "Kasvissosekeitto ja paistetut broilerisuikaleet – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kasvissosekeitto-ja-rapeat-porsaan-kylkikuutiot.html",
+  "title": "Kasvissosekeitto ja rapeat porsaan kylkikuutiot – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kaurapuuro-ja-keitetty-kananmuna.html",
+  "title": "Kaurapuuro ja keitetty kananmuna – resepti, 12 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kaurapuuro-raastetulla-omenalla-ja-kanelilla.html",
+  "title": "Kaurapuuro raastetulla omenalla ja kanelilla – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kesakeitto-broilerilla.html",
+  "title": "Kesäkeitto broilerilla – resepti, 35 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kesakurpitsa-jauhelihapaistos.html",
+  "title": "Kesäkurpitsa-jauhelihapaistos – resepti, 45 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/koipireidet-ja-juurekset-uunissa-basmatiriisi.html",
+  "title": "Koipireidet ja juurekset uunissa, basmatiriisi – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kvinoapuuro-ja-mustikat-gluteeniton.html",
+  "title": "Kvinoapuuro ja mustikat (gluteeniton) – resepti, 20 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/kvinoapuuro-omenalla-ja-kanelilla-gluteeniton.html",
+  "title": "Kvinoapuuro omenalla ja kanelilla (gluteeniton) – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lammin-broilerisalaatti-ja-basmatiriisi.html",
+  "title": "Lämmin broilerisalaatti ja basmatiriisi – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lammin-voileipa-kananmunalla-ja-tomaatilla.html",
+  "title": "Lämmin voileipä kananmunalla ja tomaatilla – resepti, 12 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lamminsavulohi-uudet-perunat-ja-tillikastike.html",
+  "title": "Lämminsavulohi, uudet perunat ja tillikastike – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lampimat-voileivat-juustolla-ja-tomaatilla.html",
+  "title": "Lämpimät voileivät juustolla ja tomaatilla – resepti, 10 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lampimat-voileivat-paprikalla-ja-juustolla.html",
+  "title": "Lämpimät voileivät paprikalla ja juustolla – resepti, 10 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lasagne-kotitekoisella-jauhelihakastikkeella.html",
+  "title": "Lasagne kotitekoisella jauhelihakastikkeella – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/laskisoosi-perunat-ja-kaali-porkkanaraaste.html",
+  "title": "Läskisoosi, perunat ja kaali-porkkanaraaste – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lihamureke-perunat-ja-porkkana-kaaliraaste.html",
+  "title": "Lihamureke, perunat ja porkkana-kaaliraaste – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lihapullakeitto.html",
+  "title": "Lihapullakeitto – resepti, 40 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lihapullat-perunamuusi-ja-porkkanaraaste.html",
+  "title": "Lihapullat, perunamuusi ja porkkanaraaste – resepti, 40 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lihapullat-ruskeassa-kastikkeessa-ja-perunat.html",
+  "title": "Lihapullat ruskeassa kastikkeessa ja perunat – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lihapullat-tomaattikastikkeessa-ja-taysjyvapasta.html",
+  "title": "Lihapullat tomaattikastikkeessa ja täysjyväpasta – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lohi-perunapannu-ja-kurkku-tomaattisalaatti.html",
+  "title": "Lohi-perunapannu ja kurkku-tomaattisalaatti – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lohi-perunasalaatti.html",
+  "title": "Lohi-perunasalaatti – resepti, 30 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lohi-pinaattipasta.html",
+  "title": "Lohi-pinaattipasta – resepti, 25 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lohikeitto.html",
+  "title": "Lohikeitto – resepti, 30 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lohikiusaus.html",
+  "title": "Lohikiusaus – resepti, 60 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/lohipyorykat-perunat-ja-kurkkusalaatti.html",
+  "title": "Lohipyörykät, perunat ja kurkkusalaatti – resepti, 35 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/makaronilaatikko.html",
+  "title": "Makaronilaatikko – resepti, 60 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/makkara-perunapannu-ja-kurkkusalaatti.html",
+  "title": "Makkara-perunapannu ja kurkkusalaatti – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/makkarakastike-ja-perunamuusi.html",
+  "title": "Makkarakastike ja perunamuusi – resepti, 30 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/makkarakeitto.html",
+  "title": "Makkarakeitto – resepti, 35 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/maksakastike-perunat-ja-punajuuri.html",
+  "title": "Maksakastike, perunat ja punajuuri – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/maksalaatikko-ilman-siirappia-ja-rusinoita.html",
+  "title": "Maksalaatikko ilman siirappia ja rusinoita – resepti, 90 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/maksapihvit-perunamuusi-ja-punajuuri.html",
+  "title": "Maksapihvit, perunamuusi ja punajuuri – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/mannapuuro-ja-mustikat.html",
+  "title": "Mannapuuro ja mustikat – resepti, 10 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/mannapuuro-mansikoilla.html",
+  "title": "Mannapuuro mansikoilla – resepti, 10 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/mannapuuro-raastetulla-omenalla.html",
+  "title": "Mannapuuro raastetulla omenalla – resepti, 10 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/mansikka-kaurasmoothie-ja-saksanpahkinat.html",
+  "title": "Mansikka-kaurasmoothie ja saksanpähkinät – resepti, 5 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/merimiespihvit.html",
+  "title": "Merimiespihvit – resepti, 90 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/munakokkeli-ruisleipa-ja-kurkku.html",
+  "title": "Munakokkeli, ruisleipä ja kurkku – resepti, 10 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/munavoi-ja-ruisleipa.html",
+  "title": "Munavoi ja ruisleipä – resepti, 12 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/mustikka-mansikkakiisseli-ja-maito.html",
+  "title": "Mustikka-mansikkakiisseli ja maito – resepti, 10 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/mustikka-viilismoothie-kauralla.html",
+  "title": "Mustikka-viilismoothie kauralla – resepti, 5 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/naudan-paahtopaisti-perunat-ja-ruskea-kastike.html",
+  "title": "Naudan paahtopaisti, perunat ja ruskea kastike – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/naudan-paistipihvi-ja-uunijuurekset.html",
+  "title": "Naudan paistipihvi ja uunijuurekset – resepti, 45 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/naudan-paistipihvi-paistetut-sipulit-ja-keitetyt-perunat.html",
+  "title": "Naudan paistipihvi, paistetut sipulit ja keitetyt perunat",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/naudan-stroganoff-ja-perunamuusi.html",
+  "title": "Naudan stroganoff ja perunamuusi – resepti, 35 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/naudanlihapata-ja-perunamuusi.html",
+  "title": "Naudanlihapata ja perunamuusi – resepti, 120 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/neljan-viljan-puuro-banaanilla-ja-saksanpahkinoilla.html",
+  "title": "Neljän viljan puuro banaanilla ja saksanpähkinöillä",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/neljan-viljan-puuro-puolukoilla.html",
+  "title": "Neljän viljan puuro puolukoilla – resepti, 10 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/ohrapuuro-vadelmilla.html",
+  "title": "Ohrapuuro vadelmilla – resepti, 10 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/paaruoat.html",
+  "title": "Lounaat ja päivälliset: 131 reseptiä | Vitruvius",
+  "type": "reseptikategoria",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/paistettu-broilerinfilee-basmatiriisi-ja-kurkku-tomaattisalaatti.html",
+  "title": "Paistettu broilerinfilee, basmatiriisi ja…",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/paistettu-lohi-basmatiriisi-ja-parsakaali.html",
+  "title": "Paistettu lohi, basmatiriisi ja parsakaali – resepti, 25 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/paistettu-sei-perunamuusi-ja-porkkanat.html",
+  "title": "Paistettu sei, perunamuusi ja porkkanat – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/paistetut-ahvenfileet-perunat-ja-tillikastike.html",
+  "title": "Paistetut ahvenfileet, perunat ja tillikastike – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/paistetut-kananmunat-ruisleipa-ja-tomaatti.html",
+  "title": "Paistetut kananmunat, ruisleipä ja tomaatti – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/pannulla-paistettu-lohi-perunat-ja-kukkakaali.html",
+  "title": "Pannulla paistettu lohi, perunat ja kukkakaali – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/perinteinen-lihakeitto.html",
+  "title": "Perinteinen lihakeitto – resepti, 120 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/peruna-kananmunasalaatti.html",
+  "title": "Peruna-kananmunasalaatti – resepti, 25 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/perunarieskat-ja-munavoi.html",
+  "title": "Perunarieskat ja munavoi – resepti, 50 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/pieni-kananmunasalaatti.html",
+  "title": "Pieni kananmunasalaatti – resepti, 12 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/pieni-peruna-kananmunasalaatti.html",
+  "title": "Pieni peruna-kananmunasalaatti – resepti, 20 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/pieni-tonnikalasalaatti.html",
+  "title": "Pieni tonnikalasalaatti – resepti, 5 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/pinaattiletut.html",
+  "title": "Pinaattiletut – resepti, 40 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/pinaattiohukaiset.html",
+  "title": "Pinaattiohukaiset – resepti, 40 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/poronkaristys-perunamuusi-ja-suolakurkku.html",
+  "title": "Poronkäristys, perunamuusi ja suolakurkku – resepti, 55 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/porsaan-jauheliha-pastavuoka.html",
+  "title": "Porsaan jauheliha-pastavuoka – resepti, 50 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/porsaan-jauhelihakeitto-juureksilla.html",
+  "title": "Porsaan jauhelihakeitto juureksilla – resepti, 40 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/porsaan-suikalekastike-tomaatista-ja-taysjyvapasta.html",
+  "title": "Porsaan suikalekastike tomaatista ja täysjyväpasta – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/porsaan-ulkofileepihvit-ja-uunijuurekset.html",
+  "title": "Porsaan ulkofileepihvit ja uunijuurekset – resepti, 45 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/porsaanfilee-kantarellikastike-ja-perunat.html",
+  "title": "Porsaanfilee, kantarellikastike ja perunat – resepti, 35 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/porsaanfileepihvit-sienikastike-ja-perunat.html",
+  "title": "Porsaanfileepihvit, sienikastike ja perunat – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/porsaankeitto-juureksilla.html",
+  "title": "Porsaankeitto juureksilla – resepti, 80 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/porsaankyljykset-keitetyt-perunat-ja-kaalisalaatti.html",
+  "title": "Porsaankyljykset, keitetyt perunat ja kaalisalaatti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/porsaankyljykset-uudet-perunat-ja-tomaattisalaatti.html",
+  "title": "Porsaankyljykset, uudet perunat ja tomaattisalaatti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/porsaanleikkeet-perunamuusi-ja-sipulikastike.html",
+  "title": "Porsaanleikkeet, perunamuusi ja sipulikastike – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/porsaanpata-juureksilla.html",
+  "title": "Porsaanpata juureksilla – resepti, 100 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/porsas-kaalipata-ja-keitetyt-perunat.html",
+  "title": "Porsas-kaalipata ja keitetyt perunat – resepti, 90 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/porsas-pinaattikastike-ja-perunat.html",
+  "title": "Porsas-pinaattikastike ja perunat – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/possu-kasviswokki-ja-basmatiriisi.html",
+  "title": "Possu-kasviswokki ja basmatiriisi – resepti, 25 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/possu-paprikakastike-ja-basmatiriisi.html",
+  "title": "Possu-paprikakastike ja basmatiriisi – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/possukastike-ja-keitetyt-perunat.html",
+  "title": "Possukastike ja keitetyt perunat – resepti, 35 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/possukiusaus.html",
+  "title": "Possukiusaus – resepti, 75 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/possumureke-perunat-ja-kaali-porkkanaraaste.html",
+  "title": "Possumureke, perunat ja kaali-porkkanaraaste – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/possupihvit-perunamuusi-ja-porkkanaraaste.html",
+  "title": "Possupihvit, perunamuusi ja porkkanaraaste – resepti, 40 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/possupyorykat-ruskeassa-kastikkeessa-perunat-ja-kurkku.html",
+  "title": "Possupyörykät ruskeassa kastikkeessa, perunat ja kurkku",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/purjo-perunakeitto-ja-paistetut-porsaansuikaleet.html",
+  "title": "Purjo-perunakeitto ja paistetut porsaansuikaleet – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/raejuusto-kurkkusalaatti-ja-ruisleipa.html",
+  "title": "Raejuusto-kurkkusalaatti ja ruisleipä – resepti, 8 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/raejuustosalaatti-ja-ruisleipa.html",
+  "title": "Raejuustosalaatti ja ruisleipä – resepti, 10 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/ruisleipa-kananmuna-ja-paprika.html",
+  "title": "Ruisleipä, kananmuna ja paprika – resepti, 12 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/ruisleipa-lohella-ja-kananmunalla.html",
+  "title": "Ruisleipä lohella ja kananmunalla – resepti, 10 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/ruisleipa-tonnikalalla-ja-kananmunalla.html",
+  "title": "Ruisleipä tonnikalalla ja kananmunalla – resepti, 10 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/ruispuuro-mustikoilla.html",
+  "title": "Ruispuuro mustikoilla – resepti, 15 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/ruispuuro-omenalla-ja-kanelilla.html",
+  "title": "Ruispuuro omenalla ja kanelilla – resepti, 15 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/ruispuuro-puolukoilla.html",
+  "title": "Ruispuuro puolukoilla – resepti, 15 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/sei-perunavuoka.html",
+  "title": "Sei-perunavuoka – resepti, 50 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/sei-tomaattipata-ja-perunat.html",
+  "title": "Sei-tomaattipata ja perunat – resepti, 35 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/seikeitto-tillilla.html",
+  "title": "Seikeitto tillillä – resepti, 30 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/sika-nauta-jauhelihakastike-ja-perunamuusi.html",
+  "title": "Sika-nauta-jauhelihakastike ja perunamuusi – resepti, 30 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/spagetti-ja-jauhelihakastike.html",
+  "title": "Spagetti ja jauhelihakastike – resepti, 35 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/spelttipuuro-maitoon-ja-vadelmat.html",
+  "title": "Spelttipuuro maitoon ja vadelmat – resepti, 10 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/spelttipuuro-omenalla-ja-kanelilla.html",
+  "title": "Spelttipuuro omenalla ja kanelilla – resepti, 10 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/taco-jauheliha-basmatiriisi-ja-tuoresalaatti.html",
+  "title": "Taco-jauheliha, basmatiriisi ja tuoresalaatti – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/talonpoikaismunakas.html",
+  "title": "Talonpoikaismunakas – resepti, 25 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/talvinen-lihapata-juureksilla.html",
+  "title": "Talvinen lihapata juureksilla – resepti, 150 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/tattaripuuro-ja-keitetty-kananmuna-gluteeniton.html",
+  "title": "Tattaripuuro ja keitetty kananmuna (gluteeniton) – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/tattaripuuro-ja-puolukat-gluteeniton.html",
+  "title": "Tattaripuuro ja puolukat (gluteeniton) – resepti, 20 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/tattaripuuro-mustikoilla-gluteeniton.html",
+  "title": "Tattaripuuro mustikoilla (gluteeniton) – resepti, 20 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/tattaripuuro-omenalla-ja-kanelilla-gluteeniton.html",
+  "title": "Tattaripuuro omenalla ja kanelilla (gluteeniton) – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/tomaattikeitto-ja-jauhelihapyorykat.html",
+  "title": "Tomaattikeitto ja jauhelihapyörykät – resepti, 35 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/tomaattimunakas-ja-ruisleipa.html",
+  "title": "Tomaattimunakas ja ruisleipä – resepti, 12 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/tomaattinen-kalakeitto.html",
+  "title": "Tomaattinen kalakeitto – resepti, 30 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/tomaattinen-possupata-ja-perunat.html",
+  "title": "Tomaattinen possupata ja perunat – resepti, 90 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/tonnikalasalaatti-kananmuna-ja-perunat.html",
+  "title": "Tonnikalasalaatti, kananmuna ja perunat – resepti, 25 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/tonnikalasalaatti-kananmunalla-ja-ruisleipa.html",
+  "title": "Tonnikalasalaatti kananmunalla ja ruisleipä – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/tuorepuuro-yon-yli-turvotettu-ja-mustikat.html",
+  "title": "Tuorepuuro (yön yli turvotettu) ja mustikat – resepti, 5 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/tuorepuuro-yon-yli-turvotettu-ja-vadelmat.html",
+  "title": "Tuorepuuro (yön yli turvotettu) ja vadelmat – resepti, 5 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/tuorepuuro-yon-yli-turvotettu-omenalla-ja-kanelilla.html",
+  "title": "Tuorepuuro (yön yli turvotettu) omenalla ja kanelilla",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/uunibroileri-basmatiriisi-ja-kasvikset.html",
+  "title": "Uunibroileri, basmatiriisi ja kasvikset – resepti, 50 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/uunibroilerivartaat-basmatiriisi-ja-kesakurpitsa.html",
+  "title": "Uunibroilerivartaat, basmatiriisi ja kesäkurpitsa – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/uunikoipireidet-basmatiriisi-ja-kaalisalaatti.html",
+  "title": "Uunikoipireidet, basmatiriisi ja kaalisalaatti – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/uunikoipireidet-paprikalla-basmatiriisi-ja-porkkanaraaste.html",
+  "title": "Uunikoipireidet paprikalla, basmatiriisi ja porkkanaraaste",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/uunilohi-perunat-ja-kasvikset.html",
+  "title": "Uunilohi, perunat ja kasvikset – resepti, 30 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/uunimakkara-perunamuusi-ja-kaalisalaatti.html",
+  "title": "Uunimakkara, perunamuusi ja kaalisalaatti – resepti, 35 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/uunimunakas-kasviksilla.html",
+  "title": "Uunimunakas kasviksilla – resepti, 40 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/uunipossu-perunat-ja-juurekset.html",
+  "title": "Uunipossu, perunat ja juurekset – resepti, 60 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/uunisei-juustokuorrutteella-ja-perunamuusi.html",
+  "title": "Uunisei juustokuorrutteella ja perunamuusi – resepti, 35 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/vadelma-kaurasmoothie-ja-mantelit.html",
+  "title": "Vadelma-kaurasmoothie ja mantelit – resepti, 5 min",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/valipalat.html",
+  "title": "Väli- ja iltapalat: 63 reseptiä | Vitruvius",
+  "type": "reseptikategoria",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/vihersmoothie-pinaatti-banaani-ja-mustikka.html",
+  "title": "Vihersmoothie: pinaatti, banaani ja mustikka – resepti",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/vispipuuro-ja-maito.html",
+  "title": "Vispipuuro ja maito – resepti, 30 min | Vitruvius",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/reseptit/vispipuuro-puolukoista-ja-mustikoista-maidon-kanssa.html",
+  "title": "Vispipuuro puolukoista ja mustikoista, maidon kanssa",
+  "type": "resepti",
+  "kind": "item"
+ },
+ {
+  "url": "/vauvan-soseet.html",
+  "title": "Vauvan soseet itse: liha, kala ja ikätaulukko | Vitruvius",
+  "type": "info",
+  "kind": "hub"
+ },
+ {
+  "url": "/vitamiinit.html",
+  "title": "Vitamiinit ja kivennäisaineet ruoasta – tarve ja lähteet",
+  "type": "info",
+  "kind": "hub"
+ }
+]
